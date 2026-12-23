@@ -3,7 +3,7 @@
 		{
 			"package_version": "1.9.0",
 			"download_url": "https://github.com/samvbeckmann/SDV_Visual_Tracker/releases/download/1.9.0/stardew_valley_randomizer.zip",
-			"sha256": "SHA",
+			"sha256": "0ded9b06208c2437dd4e940c18ccf73f7ec3f9ac3c0cc860fba72e1d2decb44c",
 			"changelog": [
 				"The Archipelago options in custom_logic (Hard Mining, Easy Fishing and so on) now count towards what is in logic.",
 				"The checklist maps are redrawn in the style of the game: Museum, Crops and Foraged Items, Fishsanity, Cooksanity, Booksanity, Friendsanity, Craftsanity and 13 more.",
