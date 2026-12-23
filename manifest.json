@@ -2,10 +2,10 @@
     "name": "Stardew Valley AP Tracker",
     "game_name": "Stardew Valley",
     "platform": "PC",
-    "package_version": "1.8.0",
+    "package_version": "1.9.0",
     "package_uid": "stardew_valley_randomizer",
-    "author": "Trey Spyre, updated by LuckwurstJoe with help from the poptracker community, fork updates by tobiaslory",
-    "versions_url": "https://raw.githubusercontent.com/tobiaslory/SDV_Visual_Tracker/refs/heads/main/versions.json",
+    "author": "Trey Spyre, updated by LuckwurstJoe with help from the poptracker community, fork updates by tobiaslory, 1.9.0 by samvbeckmann",
+    "versions_url": "https://raw.githubusercontent.com/samvbeckmann/SDV_Visual_Tracker/refs/heads/main/versions.json",
     "variants": {
         "itemrando": {
             "display_name": "Archipelago Randomizer",

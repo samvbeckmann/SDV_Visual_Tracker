@@ -15,3 +15,5 @@ Logic:
   (exported by _build/export_ap_logic.py and evaluated in scripts/ap/logic_engine.lua), including bundles, entrance randomization,
   seasons, friendship and the "months passed" logic that AP ties to received progression items.
 - Without a connection (manual tracking) the older, simplified rules are used.
+- Mods are not supported: their checks are not on the maps.
+- Most meme bundles are not on the maps either.

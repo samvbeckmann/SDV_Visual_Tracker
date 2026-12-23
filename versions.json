@@ -1,6 +1,21 @@
 {
 	"versions": [
 		{
+			"package_version": "1.9.0",
+			"download_url": "https://github.com/samvbeckmann/SDV_Visual_Tracker/releases/download/1.9.0/stardew_valley_randomizer.zip",
+			"sha256": "SHA",
+			"changelog": [
+				"The Archipelago options in custom_logic (Hard Mining, Easy Fishing and so on) now count towards what is in logic.",
+				"The checklist maps are redrawn in the style of the game: Museum, Crops and Foraged Items, Fishsanity, Cooksanity, Booksanity, Friendsanity, Craftsanity and 13 more.",
+				"Museum milestones are now on the Museum map and babies on the Friendsanity map, so both lost their own tab.",
+				"Logic fixes: Emily's and Haley's friendship checks wait until you can reach their house, and meme bundles know their joke currencies and items.",
+				"Grim Reaper Statue no longer hides without progressive tools, and Shipsanity: Hematite now shows up.",
+				"Fish details follow the Stardew Valley Wiki. Suitor and Spouse hearts are in the right columns.",
+				"Checks from mods are no longer on the maps, because the tracker has no logic for them.",
+				"The logic data comes from Stardew Valley apworld 7.4.25. The scripts that make and test it are in _build."
+			]
+		},
+		{
 			"package_version": "1.8.0",
 			"download_url": "https://github.com/tobiaslory/SDV_Visual_Tracker/releases/download/1.8.0/stardew_valley_randomizer.zip",
 			"sha256": "1c99d9482f6a22d5d937bdec3563fcebc71a57200846156f26bdde6844a36e6c",
