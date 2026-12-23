@@ -18,8 +18,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 20,
-                        "y": 40
+                        "x": 90,
+                        "y": 150
                     }
                 ],
                 "access_rules": []
@@ -38,8 +38,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 220,
-                        "y": 40
+                        "x": 502,
+                        "y": 150
                     }
                 ],
                 "access_rules": []
@@ -58,8 +58,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 420,
-                        "y": 40
+                        "x": 914,
+                        "y": 150
                     }
                 ],
                 "access_rules": []
@@ -78,8 +78,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 620,
-                        "y": 40
+                        "x": 1326,
+                        "y": 150
                     }
                 ],
                 "access_rules": []
@@ -98,8 +98,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 20,
-                        "y": 68
+                        "x": 90,
+                        "y": 210
                     }
                 ],
                 "access_rules": []
@@ -118,8 +118,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 220,
-                        "y": 68
+                        "x": 502,
+                        "y": 210
                     }
                 ],
                 "access_rules": []
@@ -138,8 +138,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 420,
-                        "y": 68
+                        "x": 914,
+                        "y": 210
                     }
                 ],
                 "access_rules": []
@@ -158,8 +158,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 620,
-                        "y": 68
+                        "x": 1326,
+                        "y": 210
                     }
                 ],
                 "access_rules": []
@@ -178,8 +178,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 20,
-                        "y": 96
+                        "x": 90,
+                        "y": 270
                     }
                 ],
                 "access_rules": []
@@ -198,8 +198,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 220,
-                        "y": 96
+                        "x": 502,
+                        "y": 270
                     }
                 ],
                 "access_rules": []
@@ -218,8 +218,8 @@
                 "map_locations": [
                     {
                         "map": "Walnut_Purchase",
-                        "x": 420,
-                        "y": 96
+                        "x": 914,
+                        "y": 270
                     }
                 ],
                 "access_rules": []

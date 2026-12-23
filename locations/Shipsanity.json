@@ -14,8 +14,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 120
+                        "x": 2142,
+                        "y": 152
                       }
                     ]
 				},
@@ -25,8 +25,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 120
+                        "x": 2192,
+                        "y": 152
                       }
                     ]
 				}
@@ -42,8 +42,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1147,
-                        "y": 600
+                        "x": 1270,
+                        "y": 948
                       }
                     ]
 				},
@@ -53,8 +53,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 600
+                        "x": 1320,
+                        "y": 948
                       }
                     ]
 				}
@@ -70,8 +70,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 977,
-                        "y": 240
+                        "x": 2578,
+                        "y": 216
                       }
                     ]
 				},
@@ -81,8 +81,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 240
+                        "x": 2628,
+                        "y": 216
                       }
                     ]
 				}
@@ -98,8 +98,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 297,
-                        "y": 240
+                        "x": 834,
+                        "y": 216
                       }
                     ]
 				},
@@ -109,8 +109,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 240
+                        "x": 884,
+                        "y": 216
                       }
                     ]
 				}
@@ -126,8 +126,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 180
+                        "x": 2142,
+                        "y": 216
                       }
                     ]
 				},
@@ -137,8 +137,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 180
+                        "x": 2192,
+                        "y": 216
                       }
                     ]
 				}
@@ -153,8 +153,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1487,
-                        "y": 300
+                        "x": 2142,
+                        "y": 1140
                       }
                     ]
 				},
@@ -164,8 +164,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 300
+                        "x": 2192,
+                        "y": 1140
                       }
                     ]
 				}
@@ -181,8 +181,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 240
+                        "x": 2142,
+                        "y": 280
                       }
                     ]
 				},
@@ -192,8 +192,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 240
+                        "x": 2192,
+                        "y": 280
                       }
                     ]
 				}
@@ -208,8 +208,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 420
+                        "x": 2628,
+                        "y": 408
                       }
                     ]
 				}
@@ -225,8 +225,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 360
+                        "x": 398,
+                        "y": 408
                       }
                     ]
 				},
@@ -236,8 +236,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 360
+                        "x": 448,
+                        "y": 408
                       }
                     ]
 				}
@@ -253,8 +253,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 240
+                        "x": 1270,
+                        "y": 152
                       }
                     ]
 				},
@@ -264,8 +264,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 240
+                        "x": 1320,
+                        "y": 152
                       }
                     ]
 				}
@@ -281,8 +281,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 300
+                        "x": 2142,
+                        "y": 344
                       }
                     ]
 				},
@@ -292,8 +292,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 300
+                        "x": 2192,
+                        "y": 344
                       }
                     ]
 				}
@@ -309,8 +309,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 977,
-                        "y": 360
+                        "x": 2578,
+                        "y": 344
                       }
                     ]
 				},
@@ -320,8 +320,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 360
+                        "x": 2628,
+                        "y": 344
                       }
                     ]
 				}
@@ -337,8 +337,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1147,
-                        "y": 660
+                        "x": 1270,
+                        "y": 1012
                       }
                     ]
 				},
@@ -348,8 +348,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 660
+                        "x": 1320,
+                        "y": 1012
                       }
                     ]
 				}
@@ -365,8 +365,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 297,
-                        "y": 360
+                        "x": 834,
+                        "y": 344
                       }
                     ]
 				},
@@ -376,8 +376,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 360
+                        "x": 884,
+                        "y": 344
                       }
                     ]
 				}
@@ -393,8 +393,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 180
+                        "x": 398,
+                        "y": 216
                       }
                     ]
 				},
@@ -404,8 +404,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 180
+                        "x": 448,
+                        "y": 216
                       }
                     ]
 				}
@@ -420,8 +420,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 120
+                        "x": 1320,
+                        "y": 1140
                       }
                     ]
 				}
@@ -436,8 +436,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 480
+                        "x": 2628,
+                        "y": 472
                       }
                     ]
 				}
@@ -453,8 +453,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 297,
-                        "y": 300
+                        "x": 834,
+                        "y": 280
                       }
                     ]
 				},
@@ -464,8 +464,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 300
+                        "x": 884,
+                        "y": 280
                       }
                     ]
 				}
@@ -480,8 +480,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 180
+                        "x": 1320,
+                        "y": 1204
                       }
                     ]
 				}
@@ -497,8 +497,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 240
+                        "x": 398,
+                        "y": 280
                       }
                     ]
 				},
@@ -508,8 +508,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 240
+                        "x": 448,
+                        "y": 280
                       }
                     ]
 				}
@@ -524,8 +524,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 540
+                        "x": 2628,
+                        "y": 536
                       }
                     ]
 				}
@@ -540,8 +540,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 300
+                        "x": 1756,
+                        "y": 948
                       }
                     ]
 				}
@@ -557,8 +557,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 300
+                        "x": 1270,
+                        "y": 216
                       }
                     ]
 				},
@@ -568,8 +568,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 300
+                        "x": 1320,
+                        "y": 216
                       }
                     ]
 				}
@@ -585,8 +585,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 360
+                        "x": 2142,
+                        "y": 408
                       }
                     ]
 				},
@@ -596,8 +596,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 360
+                        "x": 2192,
+                        "y": 408
                       }
                     ]
 				}
@@ -612,8 +612,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 300
+                        "x": 448,
+                        "y": 1012
                       }
                     ]
 				}
@@ -628,8 +628,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 360
+                        "x": 448,
+                        "y": 1076
                       }
                     ]
 				}
@@ -644,8 +644,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 420
+                        "x": 884,
+                        "y": 408
                       }
                     ]
 				}
@@ -660,8 +660,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 480
+                        "x": 884,
+                        "y": 472
                       }
                     ]
 				}
@@ -677,8 +677,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 420
+                        "x": 2142,
+                        "y": 472
                       }
                     ]
 				},
@@ -688,8 +688,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 420
+                        "x": 2192,
+                        "y": 472
                       }
                     ]
 				}
@@ -705,8 +705,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 480
+                        "x": 2142,
+                        "y": 536
                       }
                     ]
 				},
@@ -716,8 +716,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 480
+                        "x": 2192,
+                        "y": 536
                       }
                     ]
 				}
@@ -732,8 +732,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 540
+                        "x": 1756,
+                        "y": 536
                       }
                     ]
 				}
@@ -749,8 +749,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 300
+                        "x": 398,
+                        "y": 344
                       }
                     ]
 				},
@@ -760,8 +760,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 300
+                        "x": 448,
+                        "y": 344
                       }
                     ]
 				}
@@ -776,8 +776,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 420
+                        "x": 2628,
+                        "y": 1012
                       }
                     ]
 				}
@@ -793,8 +793,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 540
+                        "x": 2142,
+                        "y": 600
                       }
                     ]
 				},
@@ -804,8 +804,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 540
+                        "x": 2192,
+                        "y": 600
                       }
                     ]
 				}
@@ -821,8 +821,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 120
+                        "x": 398,
+                        "y": 152
                       }
                     ]
 				},
@@ -832,8 +832,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 120
+                        "x": 448,
+                        "y": 152
                       }
                     ]
 				}
@@ -848,7 +848,7 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
+                        "x": 2628,
                         "y": 600
                       }
                     ]
@@ -864,8 +864,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 420
+                        "x": 884,
+                        "y": 948
                       }
                     ]
 				}
@@ -881,8 +881,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 360
+                        "x": 1270,
+                        "y": 280
                       }
                     ]
 				},
@@ -892,8 +892,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 360
+                        "x": 1320,
+                        "y": 280
                       }
                     ]
 				}
@@ -909,8 +909,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 480
+                        "x": 1270,
+                        "y": 408
                       }
                     ]
 				},
@@ -920,8 +920,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 480
+                        "x": 1320,
+                        "y": 408
                       }
                     ]
 				}
@@ -937,8 +937,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 420
+                        "x": 398,
+                        "y": 472
                       }
                     ]
 				},
@@ -948,8 +948,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 420
+                        "x": 448,
+                        "y": 472
                       }
                     ]
 				}
@@ -964,8 +964,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 540
+                        "x": 884,
+                        "y": 536
                       }
                     ]
 				}
@@ -980,8 +980,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 480
+                        "x": 2628,
+                        "y": 1076
                       }
                     ]
 				}
@@ -996,8 +996,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1487,
-                        "y": 360
+                        "x": 2578,
+                        "y": 948
                       }
                     ]
 				},
@@ -1007,8 +1007,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 360
+                        "x": 2628,
+                        "y": 948
                       }
                     ]
 				},
@@ -1024,8 +1024,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 420
+                        "x": 1270,
+                        "y": 344
                       }
                     ]
 				},
@@ -1035,8 +1035,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 420
+                        "x": 1320,
+                        "y": 344
                       }
                     ]
 				}
@@ -1051,7 +1051,7 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
+                        "x": 884,
                         "y": 600
                       }
                     ]
@@ -1067,8 +1067,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 360
+                        "x": 1756,
+                        "y": 1012
                       }
                     ]
 				}
@@ -1084,8 +1084,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 360
+                        "x": 1706,
+                        "y": 344
                       }
                     ]
 				},
@@ -1095,8 +1095,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 360
+                        "x": 1756,
+                        "y": 344
                       }
                     ]
 				}
@@ -1112,8 +1112,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 480
+                        "x": 398,
+                        "y": 536
                       }
                     ]
 				},
@@ -1123,8 +1123,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 480
+                        "x": 448,
+                        "y": 536
                       }
                     ]
 				}
@@ -1140,8 +1140,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 420
+                        "x": 1706,
+                        "y": 408
                       }
                     ]
 				},
@@ -1151,8 +1151,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 420
+                        "x": 1756,
+                        "y": 408
                       }
                     ]
 				}
@@ -1167,8 +1167,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1487,
-                        "y": 120
+                        "x": 2142,
+                        "y": 948
                       }
                     ]
 				  },
@@ -1178,8 +1178,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 120
+                        "x": 2192,
+                        "y": 948
                       }
                     ]
 				  }
@@ -1195,8 +1195,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 977,
-                        "y": 300
+                        "x": 2578,
+                        "y": 280
                       }
                     ]
 				},
@@ -1206,8 +1206,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 300
+                        "x": 2628,
+                        "y": 280
                       }
                     ]
 				}
@@ -1223,8 +1223,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 540
+                        "x": 1270,
+                        "y": 472
                       }
                     ]
 				},
@@ -1234,8 +1234,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 540
+                        "x": 1320,
+                        "y": 472
                       }
                     ]
 				}
@@ -1251,8 +1251,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 540
+                        "x": 398,
+                        "y": 600
                       }
                     ]
 				},
@@ -1262,8 +1262,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 540
+                        "x": 448,
+                        "y": 600
                       }
                     ]
 				}
@@ -1279,8 +1279,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1147,
-                        "y": 240
+                        "x": 398,
+                        "y": 948
                       }
                     ]
 				},
@@ -1290,8 +1290,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 240
+                        "x": 448,
+                        "y": 948
                       }
                     ]
 				}
@@ -1307,8 +1307,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 600
+                        "x": 2142,
+                        "y": 664
                       }
                     ]
 				},
@@ -1318,8 +1318,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 600
+                        "x": 2192,
+                        "y": 664
                       }
                     ]
 				}
@@ -1334,8 +1334,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 660
+                        "x": 2628,
+                        "y": 664
                       }
                     ]
 				}
@@ -1350,8 +1350,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1487,
-                        "y": 180
+                        "x": 2142,
+                        "y": 1012
                       }
                     ]
 				},
@@ -1361,8 +1361,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 180
+                        "x": 2192,
+                        "y": 1012
                       }
                     ]
 				}
@@ -1378,8 +1378,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 600
+                        "x": 1270,
+                        "y": 536
                       }
                     ]
 				},
@@ -1389,8 +1389,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 600
+                        "x": 1320,
+                        "y": 536
                       }
                     ]
 				}
@@ -1405,8 +1405,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 420
+                        "x": 1756,
+                        "y": 1076
                       }
                     ]
 				}
@@ -1422,8 +1422,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 467,
-                        "y": 660
+                        "x": 1270,
+                        "y": 600
                       }
                     ]
 				},
@@ -1433,8 +1433,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 660
+                        "x": 1320,
+                        "y": 600
                       }
                     ]
 				}
@@ -1449,8 +1449,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 120
+                        "x": 2628,
+                        "y": 728
                       }
                     ]
 				}
@@ -1466,8 +1466,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 600
+                        "x": 398,
+                        "y": 664
                       }
                     ]
 				},
@@ -1477,8 +1477,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 600
+                        "x": 448,
+                        "y": 664
                       }
                     ]
 				}
@@ -1493,8 +1493,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 660
+                        "x": 884,
+                        "y": 664
                       }
                     ]
 				}
@@ -1509,8 +1509,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 480
+                        "x": 1756,
+                        "y": 1140
                       }
                     ]
 				}
@@ -1525,8 +1525,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 480
+                        "x": 884,
+                        "y": 1012
                       }
                     ]
 				}
@@ -1541,7 +1541,7 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
+                        "x": 1756,
                         "y": 600
                       }
                     ]
@@ -1557,8 +1557,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 120
+                        "x": 884,
+                        "y": 728
                       }
                     ]
 				}
@@ -1574,8 +1574,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 180
+                        "x": 1706,
+                        "y": 152
                       }
                     ]
 				},
@@ -1585,8 +1585,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 180
+                        "x": 1756,
+                        "y": 152
                       }
                     ]
 				}
@@ -1602,8 +1602,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 297,
-                        "y": 120
+                        "x": 398,
+                        "y": 792
                       }
                     ]
 				},
@@ -1613,8 +1613,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 120
+                        "x": 448,
+                        "y": 792
                       }
                     ]
 				}
@@ -1630,8 +1630,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 120
+                        "x": 1270,
+                        "y": 664
                       }
                     ]
 				},
@@ -1641,8 +1641,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 120
+                        "x": 1320,
+                        "y": 664
                       }
                     ]
 				}
@@ -1658,8 +1658,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 480
+                        "x": 1706,
+                        "y": 472
                       }
                     ]
 				},
@@ -1669,8 +1669,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 480
+                        "x": 1756,
+                        "y": 472
                       }
                     ]
 				}
@@ -1686,8 +1686,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 977,
-                        "y": 120
+                        "x": 2142,
+                        "y": 792
                       }
                     ]
 				},
@@ -1697,8 +1697,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 120
+                        "x": 2192,
+                        "y": 792
                       }
                     ]
 				}
@@ -1714,8 +1714,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 807,
-                        "y": 660
+                        "x": 2142,
+                        "y": 728
                       }
                     ]
 				},
@@ -1725,8 +1725,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 863,
-                        "y": 660
+                        "x": 2192,
+                        "y": 728
                       }
                     ]
 				}
@@ -1741,8 +1741,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 660
+                        "x": 1756,
+                        "y": 664
                       }
                     ]
 				}
@@ -1757,8 +1757,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1487,
-                        "y": 240
+                        "x": 2142,
+                        "y": 1076
                       }
                     ]
 				},
@@ -1768,8 +1768,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1543,
-                        "y": 240
+                        "x": 2192,
+                        "y": 1076
                       }
                     ]
 				}
@@ -1785,8 +1785,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1317,
-                        "y": 240
+                        "x": 1270,
+                        "y": 1076
                       }
                     ]
 				},
@@ -1796,8 +1796,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1373,
-                        "y": 240
+                        "x": 1320,
+                        "y": 1076
                       }
                     ]
 				}
@@ -1813,8 +1813,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 240
+                        "x": 1706,
+                        "y": 216
                       }
                     ]
 				},
@@ -1824,8 +1824,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 240
+                        "x": 1756,
+                        "y": 216
                       }
                     ]
 				}
@@ -1841,8 +1841,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 297,
-                        "y": 180
+                        "x": 834,
+                        "y": 152
                       }
                     ]
 				},
@@ -1852,8 +1852,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 353,
-                        "y": 180
+                        "x": 884,
+                        "y": 152
                       }
                     ]
 				}
@@ -1869,8 +1869,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 127,
-                        "y": 660
+                        "x": 398,
+                        "y": 728
                       }
                     ]
 				},
@@ -1880,8 +1880,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 183,
-                        "y": 660
+                        "x": 448,
+                        "y": 728
                       }
                     ]
 				}
@@ -1897,8 +1897,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 637,
-                        "y": 300
+                        "x": 1706,
+                        "y": 280
                       }
                     ]
 				},
@@ -1908,8 +1908,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 693,
-                        "y": 300
+                        "x": 1756,
+                        "y": 280
                       }
                     ]
 				}
@@ -1924,8 +1924,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 523,
-                        "y": 180
+                        "x": 884,
+                        "y": 792
                       }
                     ]
 				}
@@ -1940,8 +1940,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 180
+                        "x": 2628,
+                        "y": 792
                       }
                     ]
 				}
@@ -1956,8 +1956,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1203,
-                        "y": 540
+                        "x": 884,
+                        "y": 1076
                       }
                     ]
 				}
@@ -1973,8 +1973,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 977,
-                        "y": 180
+                        "x": 2578,
+                        "y": 152
                       }
                     ]
 				},
@@ -1984,8 +1984,8 @@
 					"map_locations":[
                       {
                         "map":"Crops and Foraged Items",
-                        "x": 1033,
-                        "y": 180
+                        "x": 2628,
+                        "y": 152
                       }
                     ]
 				}

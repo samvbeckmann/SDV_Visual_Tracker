@@ -17,9 +17,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Babies",
-                        "x": 20,
-                        "y": 40
+                        "map": "Friendsanity",
+                        "x": 958,
+                        "y": 1192
                     }
                 ]
             },
@@ -36,9 +36,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "Babies",
-                        "x": 220,
-                        "y": 40
+                        "map": "Friendsanity",
+                        "x": 1372,
+                        "y": 1192
                     }
                 ]
             }

@@ -162,52 +162,18 @@
                                         {
                                             "title": "Museum",
                                             "content": {
-                                                "type": "tabbed",
-                                                "tabs": [
-                                                    {
-                                                        "title": "Artifacts & Minerals",
-                                                        "content": {
-                                                            "type": "map",
-                                                            "maps": [
-                                                                "Museum_Donations"
-                                                            ]
-                                                        }
-                                                    },
-                                                    {
-                                                        "title": "Milestones",
-                                                        "content": {
-                                                            "type": "map",
-                                                            "maps": [
-                                                                "Museum_Milestones"
-                                                            ]
-                                                        }
-                                                    }
+                                                "type": "map",
+                                                "maps": [
+                                                    "Museum_Donations"
                                                 ]
                                             }
                                         },
                                         {
                                             "title": "Friends",
                                             "content": {
-                                                "type": "tabbed",
-                                                "tabs": [
-                                                    {
-                                                        "title": "Friendsanity",
-                                                        "content": {
-                                                            "type": "map",
-                                                            "maps": [
-                                                                "Friendsanity"
-                                                            ]
-                                                        }
-                                                    },
-                                                    {
-                                                        "title": "Babies",
-                                                        "content": {
-                                                            "type": "map",
-                                                            "maps": [
-                                                                "Babies"
-                                                            ]
-                                                        }
-                                                    }
+                                                "type": "map",
+                                                "maps": [
+                                                    "Friendsanity"
                                                 ]
                                             }
                                         },

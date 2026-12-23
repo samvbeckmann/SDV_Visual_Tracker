@@ -21,8 +21,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 40
+                                "x": 90,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -41,8 +41,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 40
+                                "x": 502,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -61,8 +61,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 40
+                                "x": 914,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -81,8 +81,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 40
+                                "x": 1326,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -101,8 +101,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 68
+                                "x": 90,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -121,8 +121,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 68
+                                "x": 502,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -141,8 +141,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 68
+                                "x": 914,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -161,8 +161,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 68
+                                "x": 1326,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -181,8 +181,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 96
+                                "x": 90,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -201,8 +201,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 96
+                                "x": 502,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -221,8 +221,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 96
+                                "x": 914,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -241,8 +241,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 96
+                                "x": 1326,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -261,8 +261,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 124
+                                "x": 90,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -281,8 +281,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 124
+                                "x": 502,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -301,8 +301,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 124
+                                "x": 914,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -321,8 +321,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 124
+                                "x": 1326,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -341,8 +341,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 152
+                                "x": 90,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -361,8 +361,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 152
+                                "x": 502,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -381,8 +381,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 152
+                                "x": 914,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -401,8 +401,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 152
+                                "x": 1326,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -421,8 +421,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 180
+                                "x": 90,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -446,8 +446,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 244
+                                "x": 90,
+                                "y": 602
                             }
                         ],
                         "access_rules": []
@@ -466,8 +466,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 244
+                                "x": 502,
+                                "y": 602
                             }
                         ],
                         "access_rules": []
@@ -486,8 +486,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 244
+                                "x": 914,
+                                "y": 602
                             }
                         ],
                         "access_rules": []
@@ -506,8 +506,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 244
+                                "x": 1326,
+                                "y": 602
                             }
                         ],
                         "access_rules": []
@@ -526,8 +526,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 272
+                                "x": 90,
+                                "y": 662
                             }
                         ],
                         "access_rules": []
@@ -546,8 +546,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 272
+                                "x": 502,
+                                "y": 662
                             }
                         ],
                         "access_rules": []
@@ -566,8 +566,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 272
+                                "x": 914,
+                                "y": 662
                             }
                         ],
                         "access_rules": []
@@ -586,8 +586,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 272
+                                "x": 1326,
+                                "y": 662
                             }
                         ],
                         "access_rules": []
@@ -606,8 +606,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 300
+                                "x": 90,
+                                "y": 722
                             }
                         ],
                         "access_rules": []
@@ -626,8 +626,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 300
+                                "x": 502,
+                                "y": 722
                             }
                         ],
                         "access_rules": []
@@ -646,8 +646,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 300
+                                "x": 914,
+                                "y": 722
                             }
                         ],
                         "access_rules": []
@@ -666,8 +666,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 300
+                                "x": 1326,
+                                "y": 722
                             }
                         ],
                         "access_rules": []
@@ -686,8 +686,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 328
+                                "x": 90,
+                                "y": 782
                             }
                         ],
                         "access_rules": []
@@ -706,8 +706,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 328
+                                "x": 502,
+                                "y": 782
                             }
                         ],
                         "access_rules": []
@@ -726,8 +726,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 328
+                                "x": 914,
+                                "y": 782
                             }
                         ],
                         "access_rules": []
@@ -746,8 +746,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 328
+                                "x": 1326,
+                                "y": 782
                             }
                         ],
                         "access_rules": []
@@ -766,8 +766,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 356
+                                "x": 90,
+                                "y": 842
                             }
                         ],
                         "access_rules": []
@@ -786,8 +786,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 356
+                                "x": 502,
+                                "y": 842
                             }
                         ],
                         "access_rules": []
@@ -806,8 +806,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 356
+                                "x": 914,
+                                "y": 842
                             }
                         ],
                         "access_rules": []
@@ -826,8 +826,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 356
+                                "x": 1326,
+                                "y": 842
                             }
                         ],
                         "access_rules": []
@@ -846,8 +846,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 384
+                                "x": 90,
+                                "y": 902
                             }
                         ],
                         "access_rules": []
@@ -866,8 +866,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 384
+                                "x": 502,
+                                "y": 902
                             }
                         ],
                         "access_rules": []
@@ -891,8 +891,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 448
+                                "x": 90,
+                                "y": 1054
                             }
                         ],
                         "access_rules": []
@@ -911,8 +911,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 448
+                                "x": 502,
+                                "y": 1054
                             }
                         ],
                         "access_rules": []
@@ -931,8 +931,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 448
+                                "x": 914,
+                                "y": 1054
                             }
                         ],
                         "access_rules": []
@@ -951,8 +951,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 448
+                                "x": 1326,
+                                "y": 1054
                             }
                         ],
                         "access_rules": []
@@ -971,8 +971,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 476
+                                "x": 90,
+                                "y": 1114
                             }
                         ],
                         "access_rules": []
@@ -991,8 +991,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 476
+                                "x": 502,
+                                "y": 1114
                             }
                         ],
                         "access_rules": []
@@ -1011,8 +1011,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 476
+                                "x": 914,
+                                "y": 1114
                             }
                         ],
                         "access_rules": []
@@ -1031,8 +1031,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 476
+                                "x": 1326,
+                                "y": 1114
                             }
                         ],
                         "access_rules": []
@@ -1051,8 +1051,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 504
+                                "x": 90,
+                                "y": 1174
                             }
                         ],
                         "access_rules": []
@@ -1071,8 +1071,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 504
+                                "x": 502,
+                                "y": 1174
                             }
                         ],
                         "access_rules": []
@@ -1091,8 +1091,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 504
+                                "x": 914,
+                                "y": 1174
                             }
                         ],
                         "access_rules": []
@@ -1111,8 +1111,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 504
+                                "x": 1326,
+                                "y": 1174
                             }
                         ],
                         "access_rules": []
@@ -1131,8 +1131,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 532
+                                "x": 90,
+                                "y": 1234
                             }
                         ],
                         "access_rules": []
@@ -1151,8 +1151,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 532
+                                "x": 502,
+                                "y": 1234
                             }
                         ],
                         "access_rules": []
@@ -1171,8 +1171,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 532
+                                "x": 914,
+                                "y": 1234
                             }
                         ],
                         "access_rules": []
@@ -1191,8 +1191,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 532
+                                "x": 1326,
+                                "y": 1234
                             }
                         ],
                         "access_rules": []
@@ -1211,8 +1211,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 560
+                                "x": 90,
+                                "y": 1294
                             }
                         ],
                         "access_rules": []
@@ -1231,8 +1231,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 560
+                                "x": 502,
+                                "y": 1294
                             }
                         ],
                         "access_rules": []
@@ -1256,8 +1256,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 624
+                                "x": 90,
+                                "y": 1446
                             }
                         ],
                         "access_rules": []
@@ -1276,8 +1276,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 624
+                                "x": 502,
+                                "y": 1446
                             }
                         ],
                         "access_rules": []
@@ -1296,8 +1296,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 624
+                                "x": 914,
+                                "y": 1446
                             }
                         ],
                         "access_rules": []
@@ -1316,8 +1316,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 624
+                                "x": 1326,
+                                "y": 1446
                             }
                         ],
                         "access_rules": []
@@ -1336,8 +1336,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 652
+                                "x": 90,
+                                "y": 1506
                             }
                         ],
                         "access_rules": []
@@ -1356,8 +1356,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 652
+                                "x": 502,
+                                "y": 1506
                             }
                         ],
                         "access_rules": []
@@ -1376,8 +1376,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 652
+                                "x": 914,
+                                "y": 1506
                             }
                         ],
                         "access_rules": []
@@ -1396,8 +1396,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 652
+                                "x": 1326,
+                                "y": 1506
                             }
                         ],
                         "access_rules": []
@@ -1416,8 +1416,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 680
+                                "x": 90,
+                                "y": 1566
                             }
                         ],
                         "access_rules": []
@@ -1436,8 +1436,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 680
+                                "x": 502,
+                                "y": 1566
                             }
                         ],
                         "access_rules": []
@@ -1456,8 +1456,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 680
+                                "x": 914,
+                                "y": 1566
                             }
                         ],
                         "access_rules": []
@@ -1476,8 +1476,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 680
+                                "x": 1326,
+                                "y": 1566
                             }
                         ],
                         "access_rules": []
@@ -1496,8 +1496,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 708
+                                "x": 90,
+                                "y": 1626
                             }
                         ],
                         "access_rules": []
@@ -1516,8 +1516,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 708
+                                "x": 502,
+                                "y": 1626
                             }
                         ],
                         "access_rules": []
@@ -1536,8 +1536,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 708
+                                "x": 914,
+                                "y": 1626
                             }
                         ],
                         "access_rules": []
@@ -1556,8 +1556,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 708
+                                "x": 1326,
+                                "y": 1626
                             }
                         ],
                         "access_rules": []
@@ -1576,8 +1576,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 736
+                                "x": 90,
+                                "y": 1686
                             }
                         ],
                         "access_rules": []
@@ -1596,8 +1596,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 736
+                                "x": 502,
+                                "y": 1686
                             }
                         ],
                         "access_rules": []
@@ -1616,8 +1616,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 736
+                                "x": 914,
+                                "y": 1686
                             }
                         ],
                         "access_rules": []
@@ -1636,8 +1636,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 736
+                                "x": 1326,
+                                "y": 1686
                             }
                         ],
                         "access_rules": []
@@ -1656,8 +1656,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 764
+                                "x": 90,
+                                "y": 1746
                             }
                         ],
                         "access_rules": []
@@ -1676,8 +1676,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 764
+                                "x": 502,
+                                "y": 1746
                             }
                         ],
                         "access_rules": []
@@ -1696,8 +1696,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 764
+                                "x": 914,
+                                "y": 1746
                             }
                         ],
                         "access_rules": []
@@ -1716,8 +1716,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 764
+                                "x": 1326,
+                                "y": 1746
                             }
                         ],
                         "access_rules": []
@@ -1736,8 +1736,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 792
+                                "x": 90,
+                                "y": 1806
                             }
                         ],
                         "access_rules": []
@@ -1756,8 +1756,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 792
+                                "x": 502,
+                                "y": 1806
                             }
                         ],
                         "access_rules": []
@@ -1776,8 +1776,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 792
+                                "x": 914,
+                                "y": 1806
                             }
                         ],
                         "access_rules": []
@@ -1796,8 +1796,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 792
+                                "x": 1326,
+                                "y": 1806
                             }
                         ],
                         "access_rules": []
@@ -1816,8 +1816,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 820
+                                "x": 90,
+                                "y": 1866
                             }
                         ],
                         "access_rules": []
@@ -1836,8 +1836,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 220,
-                                "y": 820
+                                "x": 502,
+                                "y": 1866
                             }
                         ],
                         "access_rules": []
@@ -1856,8 +1856,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 420,
-                                "y": 820
+                                "x": 914,
+                                "y": 1866
                             }
                         ],
                         "access_rules": []
@@ -1876,8 +1876,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 620,
-                                "y": 820
+                                "x": 1326,
+                                "y": 1866
                             }
                         ],
                         "access_rules": []
@@ -1896,8 +1896,8 @@
                         "map_locations": [
                             {
                                 "map": "Walnutsanity",
-                                "x": 20,
-                                "y": 848
+                                "x": 90,
+                                "y": 1926
                             }
                         ],
                         "access_rules": []

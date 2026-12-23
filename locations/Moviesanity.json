@@ -21,8 +21,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 40
+                                "x": 90,
+                                "y": 150
                             }
                         ]
                     }
@@ -45,8 +45,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 104
+                                "x": 90,
+                                "y": 302
                             }
                         ]
                     },
@@ -64,8 +64,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 104
+                                "x": 502,
+                                "y": 302
                             }
                         ]
                     },
@@ -83,8 +83,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 104
+                                "x": 914,
+                                "y": 302
                             }
                         ]
                     },
@@ -102,8 +102,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 104
+                                "x": 1326,
+                                "y": 302
                             }
                         ]
                     },
@@ -121,8 +121,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 132
+                                "x": 90,
+                                "y": 362
                             }
                         ]
                     },
@@ -140,8 +140,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 132
+                                "x": 502,
+                                "y": 362
                             }
                         ]
                     },
@@ -159,8 +159,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 132
+                                "x": 914,
+                                "y": 362
                             }
                         ]
                     },
@@ -178,8 +178,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 132
+                                "x": 1326,
+                                "y": 362
                             }
                         ]
                     }
@@ -202,8 +202,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 196
+                                "x": 90,
+                                "y": 514
                             }
                         ]
                     },
@@ -221,8 +221,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 196
+                                "x": 502,
+                                "y": 514
                             }
                         ]
                     },
@@ -240,8 +240,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 196
+                                "x": 914,
+                                "y": 514
                             }
                         ]
                     },
@@ -259,8 +259,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 196
+                                "x": 1326,
+                                "y": 514
                             }
                         ]
                     },
@@ -278,8 +278,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 224
+                                "x": 90,
+                                "y": 574
                             }
                         ]
                     },
@@ -297,8 +297,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 224
+                                "x": 502,
+                                "y": 574
                             }
                         ]
                     },
@@ -316,8 +316,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 224
+                                "x": 914,
+                                "y": 574
                             }
                         ]
                     },
@@ -335,8 +335,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 224
+                                "x": 1326,
+                                "y": 574
                             }
                         ]
                     },
@@ -354,8 +354,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 252
+                                "x": 90,
+                                "y": 634
                             }
                         ]
                     },
@@ -373,8 +373,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 252
+                                "x": 502,
+                                "y": 634
                             }
                         ]
                     },
@@ -392,8 +392,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 252
+                                "x": 914,
+                                "y": 634
                             }
                         ]
                     },
@@ -411,8 +411,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 252
+                                "x": 1326,
+                                "y": 634
                             }
                         ]
                     },
@@ -430,8 +430,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 280
+                                "x": 90,
+                                "y": 694
                             }
                         ]
                     },
@@ -449,8 +449,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 280
+                                "x": 502,
+                                "y": 694
                             }
                         ]
                     },
@@ -468,8 +468,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 280
+                                "x": 914,
+                                "y": 694
                             }
                         ]
                     },
@@ -487,8 +487,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 280
+                                "x": 1326,
+                                "y": 694
                             }
                         ]
                     },
@@ -506,8 +506,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 308
+                                "x": 90,
+                                "y": 754
                             }
                         ]
                     },
@@ -525,8 +525,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 308
+                                "x": 502,
+                                "y": 754
                             }
                         ]
                     },
@@ -544,8 +544,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 308
+                                "x": 914,
+                                "y": 754
                             }
                         ]
                     },
@@ -563,8 +563,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 308
+                                "x": 1326,
+                                "y": 754
                             }
                         ]
                     },
@@ -582,8 +582,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 20,
-                                "y": 336
+                                "x": 90,
+                                "y": 814
                             }
                         ]
                     },
@@ -601,8 +601,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 220,
-                                "y": 336
+                                "x": 502,
+                                "y": 814
                             }
                         ]
                     },
@@ -620,8 +620,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 420,
-                                "y": 336
+                                "x": 914,
+                                "y": 814
                             }
                         ]
                     },
@@ -639,8 +639,8 @@
                         "map_locations": [
                             {
                                 "map": "Moviesanity",
-                                "x": 620,
-                                "y": 336
+                                "x": 1326,
+                                "y": 814
                             }
                         ]
                     }

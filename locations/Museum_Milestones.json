@@ -16,9 +16,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 145,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 90,
+                        "y": 1140
                     }
                 ]
             },
@@ -34,9 +34,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 215,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 264,
+                        "y": 1140
                     }
                 ]
             },
@@ -52,9 +52,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 290,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 438,
+                        "y": 1140
                     }
                 ]
             },
@@ -70,9 +70,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 360,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 612,
+                        "y": 1140
                     }
                 ]
             },
@@ -88,9 +88,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 433,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 786,
+                        "y": 1140
                     }
                 ]
             },
@@ -106,9 +106,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 505,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 90,
+                        "y": 1204
                     }
                 ]
             },
@@ -124,9 +124,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 575,
-                        "y": 65
+                        "map":"Museum_Donations",
+                        "x": 264,
+                        "y": 1204
                     }
                 ]
             },
@@ -142,9 +142,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 145,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 438,
+                        "y": 1204
                     }
                 ]
             },
@@ -160,9 +160,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 215,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 612,
+                        "y": 1204
                     }
                 ]
             },
@@ -178,9 +178,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 290,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 786,
+                        "y": 1204
                     }
                 ]
             },
@@ -196,9 +196,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 360,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 90,
+                        "y": 1268
                     }
                 ]
             },
@@ -214,9 +214,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 433,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 264,
+                        "y": 1268
                     }
                 ]
             },
@@ -232,9 +232,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 505,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 438,
+                        "y": 1268
                     }
                 ]
             },
@@ -250,9 +250,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 575,
-                        "y": 94
+                        "map":"Museum_Donations",
+                        "x": 612,
+                        "y": 1268
                     }
                 ]
             },
@@ -268,9 +268,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 72,
-                        "y": 220
+                        "map":"Museum_Donations",
+                        "x": 986,
+                        "y": 1140
                     }
                 ]
             },
@@ -286,9 +286,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 145,
-                        "y": 220
+                        "map":"Museum_Donations",
+                        "x": 1276,
+                        "y": 1140
                     }
                 ]
             },
@@ -304,9 +304,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 218,
-                        "y": 220
+                        "map":"Museum_Donations",
+                        "x": 1566,
+                        "y": 1140
                     }
                 ]
             },
@@ -322,9 +322,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 107,
-                        "y": 249
+                        "map":"Museum_Donations",
+                        "x": 986,
+                        "y": 1204
                     }
                 ]
             },
@@ -340,9 +340,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 180,
-                        "y": 249
+                        "map":"Museum_Donations",
+                        "x": 1276,
+                        "y": 1204
                     }
                 ]
             },
@@ -358,9 +358,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 460,
-                        "y": 220
+                        "map":"Museum_Donations",
+                        "x": 1882,
+                        "y": 1140
                     }
                 ]
             },
@@ -376,9 +376,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 533,
-                        "y": 220
+                        "map":"Museum_Donations",
+                        "x": 2172,
+                        "y": 1140
                     }
                 ]
             },
@@ -394,9 +394,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 616,
-                        "y": 220
+                        "map":"Museum_Donations",
+                        "x": 2462,
+                        "y": 1140
                     }
                 ]
             },
@@ -412,9 +412,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 460,
-                        "y": 249
+                        "map":"Museum_Donations",
+                        "x": 1882,
+                        "y": 1204
                     }
                 ]
             },
@@ -430,9 +430,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 533,
-                        "y": 249
+                        "map":"Museum_Donations",
+                        "x": 2172,
+                        "y": 1204
                     }
                 ]
             },
@@ -448,9 +448,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 616,
-                        "y": 249
+                        "map":"Museum_Donations",
+                        "x": 2462,
+                        "y": 1204
                     }
                 ]
             },
@@ -466,9 +466,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 558,
-                        "y": 337
+                        "map":"Museum_Donations",
+                        "x": 2778,
+                        "y": 1132
                     }
                 ]
             },
@@ -484,9 +484,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 167,
-                        "y": 362
+                        "map":"Museum_Donations",
+                        "x": 2778,
+                        "y": 1228
                     }
                 ]
             },
@@ -502,9 +502,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 296,
-                        "y": 337
+                        "map":"Museum_Donations",
+                        "x": 2778,
+                        "y": 1276
                     }
                 ]
             },
@@ -520,9 +520,9 @@
                 ],
                 "map_locations":[
                     {
-                        "map":"Museum_Milestones",
-                        "x": 435,
-                        "y": 362
+                        "map":"Museum_Donations",
+                        "x": 2778,
+                        "y": 1180
                     }
                 ]
             },

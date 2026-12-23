@@ -31,14 +31,14 @@
   },
   {
     "name": "Crops and Foraged Items",
-    "location_size": 10,
-    "location_border_thickness": 3,
+    "location_size": 20,
+    "location_border_thickness": 6,
     "img": "images/Croplist.png"
   },
   {
     "name": "Fishes",
-    "location_size": 10,
-    "location_border_thickness": 3,
+    "location_size": 20,
+    "location_border_thickness": 6,
     "img": "images/Fishsanity.png"
   },
   {
@@ -49,15 +49,9 @@
   },
   {
     "name": "Museum_Donations",
-    "location_size": 10,
-    "location_border_thickness": 3,
+    "location_size": 20,
+    "location_border_thickness": 6,
     "img": "images/Museum_Donations.png"
-  },
-  {
-    "name": "Museum_Milestones",
-    "location_size": 10,
-    "location_border_thickness": 3,
-    "img": "images/Museum_Milestones.png"
   },
   {
     "name": "leer",
@@ -97,110 +91,104 @@
   },
   {
     "name": "Booksanity",
-    "location_size": 10,
-    "location_border_thickness": 3,
+    "location_size": 20,
+    "location_border_thickness": 6,
     "img": "images/Booksanity.png"
   },
   {
     "name": "Cooksanity",
-    "location_size": 10,
-    "location_border_thickness": 3,
+    "location_size": 20,
+    "location_border_thickness": 6,
     "img": "images/Cooksanity.png"
   },
   {
     "name": "Friendsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Friendsanity_map.png"
   },
   {
     "name": "Eatsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Eatsanity_map.png"
   },
   {
     "name": "Craftsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Craftsanity_map.png"
   },
   {
     "name": "Hatsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Hatsanity_map.png"
   },
   {
     "name": "Monstersanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Monstersanity_map.png"
   },
   {
     "name": "Walnutsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Walnutsanity_map.png"
   },
   {
     "name": "Walnut_Purchase",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Walnut_Purchase_map.png"
   },
   {
     "name": "Chefsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Chefsanity_map.png"
   },
   {
     "name": "Moviesanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Moviesanity_map.png"
   },
   {
     "name": "Endgame",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Endgame_map.png"
   },
   {
-    "name": "Babies",
-    "location_size": 10,
-    "location_border_thickness": 2,
-    "img": "images/Babies_map.png"
-  },
-  {
     "name": "Secretsanity",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Secretsanity_map.png"
   },
   {
     "name": "Buildings",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Buildings_map.png"
   },
   {
     "name": "Mine_Elevators",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Mine_Elevators_map.png"
   },
   {
     "name": "Tool_Upgrades",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Tool_Upgrades_map.png"
   },
   {
     "name": "Story_Checks",
-    "location_size": 10,
-    "location_border_thickness": 2,
+    "location_size": 20,
+    "location_border_thickness": 4,
     "img": "images/Story_Checks_map.png"
   }
 ]

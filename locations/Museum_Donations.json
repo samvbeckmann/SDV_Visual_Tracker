@@ -15,8 +15,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 137
+                        "x": 410,
+                        "y": 152
                       }
                     ]
 				},
@@ -27,8 +27,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 137
+                        "x": 460,
+                        "y": 152
                       }
                     ]
 				}
@@ -45,8 +45,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 187
+                        "x": 410,
+                        "y": 216
                       }
                     ]
 				},
@@ -57,8 +57,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 187
+                        "x": 460,
+                        "y": 216
                       }
                     ]
 				}
@@ -75,8 +75,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 237
+                        "x": 410,
+                        "y": 280
                       }
                     ]
 				},
@@ -87,8 +87,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 237
+                        "x": 460,
+                        "y": 280
                       }
                     ]
 				}
@@ -105,8 +105,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 287
+                        "x": 410,
+                        "y": 344
                       }
                     ]
 				},
@@ -117,8 +117,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 287
+                        "x": 460,
+                        "y": 344
                       }
                     ]
 				}
@@ -135,8 +135,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 337
+                        "x": 410,
+                        "y": 408
                       }
                     ]
 				},
@@ -147,8 +147,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 337
+                        "x": 460,
+                        "y": 408
                       }
                     ]
 				}
@@ -165,8 +165,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 387
+                        "x": 410,
+                        "y": 472
                       }
                     ]
 				},
@@ -177,8 +177,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 387
+                        "x": 460,
+                        "y": 472
                       }
                     ]
 				}
@@ -195,8 +195,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 437
+                        "x": 410,
+                        "y": 536
                       }
                     ]
 				},
@@ -207,8 +207,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 437
+                        "x": 460,
+                        "y": 536
                       }
                     ]
 				}
@@ -225,8 +225,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 487
+                        "x": 410,
+                        "y": 600
                       }
                     ]
 				},
@@ -237,8 +237,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 487
+                        "x": 460,
+                        "y": 600
                       }
                     ]
 				}
@@ -255,8 +255,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 537
+                        "x": 410,
+                        "y": 664
                       }
                     ]
 				},
@@ -267,8 +267,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 537
+                        "x": 460,
+                        "y": 664
                       }
                     ]
 				}
@@ -285,8 +285,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 587
+                        "x": 410,
+                        "y": 728
                       }
                     ]
 				},
@@ -297,8 +297,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 587
+                        "x": 460,
+                        "y": 728
                       }
                     ]
 				}
@@ -315,8 +315,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 637
+                        "x": 410,
+                        "y": 792
                       }
                     ]
 				},
@@ -327,8 +327,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 637
+                        "x": 460,
+                        "y": 792
                       }
                     ]
 				}
@@ -345,8 +345,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 174,
-                        "y": 687
+                        "x": 410,
+                        "y": 856
                       }
                     ]
 				},
@@ -357,8 +357,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 224,
-                        "y": 687
+                        "x": 460,
+                        "y": 856
                       }
                     ]
 				}
@@ -375,8 +375,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 137
+                        "x": 410,
+                        "y": 920
                       }
                     ]
 				},
@@ -387,8 +387,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 137
+                        "x": 460,
+                        "y": 920
                       }
                     ]
 				}
@@ -405,8 +405,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 187
+                        "x": 410,
+                        "y": 984
                       }
                     ]
 				},
@@ -417,8 +417,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 187
+                        "x": 460,
+                        "y": 984
                       }
                     ]
 				}
@@ -435,8 +435,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 237
+                        "x": 858,
+                        "y": 152
                       }
                     ]
 				},
@@ -447,8 +447,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 237
+                        "x": 908,
+                        "y": 152
                       }
                     ]
 				}
@@ -465,8 +465,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 287
+                        "x": 858,
+                        "y": 216
                       }
                     ]
 				},
@@ -477,8 +477,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 287
+                        "x": 908,
+                        "y": 216
                       }
                     ]
 				}
@@ -495,8 +495,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 337
+                        "x": 858,
+                        "y": 280
                       }
                     ]
 				},
@@ -507,8 +507,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 337
+                        "x": 908,
+                        "y": 280
                       }
                     ]
 				}
@@ -525,8 +525,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 387
+                        "x": 858,
+                        "y": 344
                       }
                     ]
 				},
@@ -537,8 +537,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 387
+                        "x": 908,
+                        "y": 344
                       }
                     ]
 				}
@@ -555,8 +555,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 437
+                        "x": 858,
+                        "y": 408
                       }
                     ]
 				},
@@ -567,8 +567,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 437
+                        "x": 908,
+                        "y": 408
                       }
                     ]
 				}
@@ -585,8 +585,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 487
+                        "x": 858,
+                        "y": 472
                       }
                     ]
 				},
@@ -597,8 +597,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 487
+                        "x": 908,
+                        "y": 472
                       }
                     ]
 				}
@@ -615,8 +615,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 537
+                        "x": 858,
+                        "y": 536
                       }
                     ]
 				},
@@ -627,8 +627,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 537
+                        "x": 908,
+                        "y": 536
                       }
                     ]
 				}
@@ -645,8 +645,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 587
+                        "x": 858,
+                        "y": 600
                       }
                     ]
 				},
@@ -657,8 +657,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 587
+                        "x": 908,
+                        "y": 600
                       }
                     ]
 				}
@@ -675,8 +675,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 637
+                        "x": 858,
+                        "y": 664
                       }
                     ]
 				},
@@ -687,8 +687,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 637
+                        "x": 908,
+                        "y": 664
                       }
                     ]
 				}
@@ -705,8 +705,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 334,
-                        "y": 687
+                        "x": 858,
+                        "y": 728
                       }
                     ]
 				},
@@ -717,8 +717,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 384,
-                        "y": 687
+                        "x": 908,
+                        "y": 728
                       }
                     ]
 				}
@@ -735,8 +735,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 137
+                        "x": 858,
+                        "y": 792
                       }
                     ]
 				},
@@ -747,8 +747,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 137
+                        "x": 908,
+                        "y": 792
                       }
                     ]
 				}
@@ -765,8 +765,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 187
+                        "x": 858,
+                        "y": 856
                       }
                     ]
 				},
@@ -777,8 +777,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 187
+                        "x": 908,
+                        "y": 856
                       }
                     ]
 				}
@@ -795,8 +795,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 237
+                        "x": 858,
+                        "y": 920
                       }
                     ]
 				},
@@ -807,8 +807,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 237
+                        "x": 908,
+                        "y": 920
                       }
                     ]
 				}
@@ -825,8 +825,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 287
+                        "x": 1306,
+                        "y": 152
                       }
                     ]
 				},
@@ -837,8 +837,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 287
+                        "x": 1356,
+                        "y": 152
                       }
                     ]
 				}
@@ -855,8 +855,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 337
+                        "x": 1306,
+                        "y": 216
                       }
                     ]
 				},
@@ -867,8 +867,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 337
+                        "x": 1356,
+                        "y": 216
                       }
                     ]
 				}
@@ -885,8 +885,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 387
+                        "x": 1306,
+                        "y": 280
                       }
                     ]
 				},
@@ -897,8 +897,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 387
+                        "x": 1356,
+                        "y": 280
                       }
                     ]
 				}
@@ -915,8 +915,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 437
+                        "x": 1306,
+                        "y": 344
                       }
                     ]
 				},
@@ -927,8 +927,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 437
+                        "x": 1356,
+                        "y": 344
                       }
                     ]
 				}
@@ -945,8 +945,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 487
+                        "x": 1306,
+                        "y": 408
                       }
                     ]
 				},
@@ -957,8 +957,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 487
+                        "x": 1356,
+                        "y": 408
                       }
                     ]
 				}
@@ -975,8 +975,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 537
+                        "x": 1306,
+                        "y": 472
                       }
                     ]
 				},
@@ -987,8 +987,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 537
+                        "x": 1356,
+                        "y": 472
                       }
                     ]
 				}
@@ -1005,8 +1005,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 587
+                        "x": 1306,
+                        "y": 536
                       }
                     ]
 				},
@@ -1017,8 +1017,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 587
+                        "x": 1356,
+                        "y": 536
                       }
                     ]
 				}
@@ -1035,8 +1035,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 637
+                        "x": 1306,
+                        "y": 600
                       }
                     ]
 				},
@@ -1047,8 +1047,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 637
+                        "x": 1356,
+                        "y": 600
                       }
                     ]
 				}
@@ -1065,8 +1065,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 494,
-                        "y": 687
+                        "x": 1306,
+                        "y": 664
                       }
                     ]
 				},
@@ -1077,8 +1077,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 544,
-                        "y": 687
+                        "x": 1356,
+                        "y": 664
                       }
                     ]
 				}
@@ -1095,8 +1095,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 137
+                        "x": 1306,
+                        "y": 728
                       }
                     ]
 				},
@@ -1107,8 +1107,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 137
+                        "x": 1356,
+                        "y": 728
                       }
                     ]
 				}
@@ -1125,8 +1125,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 187
+                        "x": 1306,
+                        "y": 792
                       }
                     ]
 				},
@@ -1137,8 +1137,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 187
+                        "x": 1356,
+                        "y": 792
                       }
                     ]
 				}
@@ -1155,8 +1155,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 237
+                        "x": 1306,
+                        "y": 856
                       }
                     ]
 				},
@@ -1167,8 +1167,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 237
+                        "x": 1356,
+                        "y": 856
                       }
                     ]
 				}
@@ -1185,8 +1185,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 287
+                        "x": 1306,
+                        "y": 920
                       }
                     ]
 				},
@@ -1197,8 +1197,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 287
+                        "x": 1356,
+                        "y": 920
                       }
                     ]
 				}
@@ -1215,8 +1215,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 337
+                        "x": 1754,
+                        "y": 152
                       }
                     ]
 				},
@@ -1227,8 +1227,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 337
+                        "x": 1804,
+                        "y": 152
                       }
                     ]
 				}
@@ -1245,8 +1245,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 387
+                        "x": 1754,
+                        "y": 216
                       }
                     ]
 				},
@@ -1257,8 +1257,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 387
+                        "x": 1804,
+                        "y": 216
                       }
                     ]
 				}
@@ -1275,8 +1275,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 437
+                        "x": 1754,
+                        "y": 280
                       }
                     ]
 				},
@@ -1287,8 +1287,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 437
+                        "x": 1804,
+                        "y": 280
                       }
                     ]
 				}
@@ -1305,8 +1305,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 487
+                        "x": 1754,
+                        "y": 344
                       }
                     ]
 				},
@@ -1317,8 +1317,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 487
+                        "x": 1804,
+                        "y": 344
                       }
                     ]
 				}
@@ -1335,8 +1335,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 537
+                        "x": 1754,
+                        "y": 408
                       }
                     ]
 				},
@@ -1347,8 +1347,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 537
+                        "x": 1804,
+                        "y": 408
                       }
                     ]
 				}
@@ -1365,8 +1365,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 587
+                        "x": 1754,
+                        "y": 472
                       }
                     ]
 				},
@@ -1377,8 +1377,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 587
+                        "x": 1804,
+                        "y": 472
                       }
                     ]
 				}
@@ -1395,8 +1395,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 637
+                        "x": 1754,
+                        "y": 536
                       }
                     ]
 				},
@@ -1407,8 +1407,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 637
+                        "x": 1804,
+                        "y": 536
                       }
                     ]
 				}
@@ -1425,8 +1425,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 659,
-                        "y": 687
+                        "x": 1754,
+                        "y": 600
                       }
                     ]
 				},
@@ -1437,8 +1437,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 709,
-                        "y": 687
+                        "x": 1804,
+                        "y": 600
                       }
                     ]
 				}
@@ -1455,8 +1455,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 137
+                        "x": 1754,
+                        "y": 664
                       }
                     ]
 				},
@@ -1467,8 +1467,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 137
+                        "x": 1804,
+                        "y": 664
                       }
                     ]
 				}
@@ -1485,8 +1485,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 187
+                        "x": 1754,
+                        "y": 728
                       }
                     ]
 				},
@@ -1497,8 +1497,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 187
+                        "x": 1804,
+                        "y": 728
                       }
                     ]
 				}
@@ -1515,8 +1515,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 237
+                        "x": 1754,
+                        "y": 792
                       }
                     ]
 				},
@@ -1527,8 +1527,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 237
+                        "x": 1804,
+                        "y": 792
                       }
                     ]
 				}
@@ -1545,8 +1545,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 287
+                        "x": 1754,
+                        "y": 856
                       }
                     ]
 				},
@@ -1557,8 +1557,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 287
+                        "x": 1804,
+                        "y": 856
                       }
                     ]
 				}
@@ -1575,8 +1575,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 337
+                        "x": 1754,
+                        "y": 920
                       }
                     ]
 				},
@@ -1587,8 +1587,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 337
+                        "x": 1804,
+                        "y": 920
                       }
                     ]
 				}
@@ -1605,8 +1605,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 437
+                        "x": 2202,
+                        "y": 152
                       }
                     ]
 				},
@@ -1617,8 +1617,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 437
+                        "x": 2252,
+                        "y": 152
                       }
                     ]
 				}
@@ -1635,8 +1635,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 487
+                        "x": 2202,
+                        "y": 216
                       }
                     ]
 				},
@@ -1647,8 +1647,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 487
+                        "x": 2252,
+                        "y": 216
                       }
                     ]
 				}
@@ -1665,8 +1665,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 539
+                        "x": 2202,
+                        "y": 280
                       }
                     ]
 				},
@@ -1677,8 +1677,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 539
+                        "x": 2252,
+                        "y": 280
                       }
                     ]
 				}
@@ -1695,8 +1695,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 587
+                        "x": 2202,
+                        "y": 344
                       }
                     ]
 				},
@@ -1707,8 +1707,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 587
+                        "x": 2252,
+                        "y": 344
                       }
                     ]
 				}
@@ -1725,16 +1725,10 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 637,
+                        "x": 2202,
+                        "y": 408,
 						//"force_invisibility_rules": ["museum_milestone","museum_off"],
-                      },
-					  {
-                        "map":"Museum_Milestones",
-                        "x": 60,
-                        "y": 337,
-						//"restrict_visibility_rules": ["museum_milestone"],
-						}
+                      }
                     ]
 				},
 				{
@@ -1744,8 +1738,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 637
+                        "x": 2252,
+                        "y": 408
                       }
                     ]
 				}
@@ -1762,8 +1756,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 819,
-                        "y": 687
+                        "x": 2202,
+                        "y": 472
                       }
                     ]
 				},
@@ -1774,8 +1768,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 869,
-                        "y": 687
+                        "x": 2252,
+                        "y": 472
                       }
                     ]
 				}
@@ -1792,8 +1786,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 137
+                        "x": 2202,
+                        "y": 536
                       }
                     ]
 				},
@@ -1804,8 +1798,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 137
+                        "x": 2252,
+                        "y": 536
                       }
                     ]
 				}
@@ -1822,8 +1816,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 187
+                        "x": 2202,
+                        "y": 600
                       }
                     ]
 				},
@@ -1834,8 +1828,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 187
+                        "x": 2252,
+                        "y": 600
                       }
                     ]
 				}
@@ -1852,8 +1846,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 237
+                        "x": 2202,
+                        "y": 664
                       }
                     ]
 				},
@@ -1864,8 +1858,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 237
+                        "x": 2252,
+                        "y": 664
                       }
                     ]
 				}
@@ -1882,8 +1876,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 287
+                        "x": 2202,
+                        "y": 728
                       }
                     ]
 				},
@@ -1894,8 +1888,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 287
+                        "x": 2252,
+                        "y": 728
                       }
                     ]
 				}
@@ -1912,8 +1906,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 337
+                        "x": 2202,
+                        "y": 792
                       }
                     ]
 				},
@@ -1924,8 +1918,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 337
+                        "x": 2252,
+                        "y": 792
                       }
                     ]
 				}
@@ -1942,8 +1936,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 387
+                        "x": 2202,
+                        "y": 856
                       }
                     ]
 				},
@@ -1954,8 +1948,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 387
+                        "x": 2252,
+                        "y": 856
                       }
                     ]
 				}
@@ -1972,8 +1966,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 437
+                        "x": 2202,
+                        "y": 920
                       }
                     ]
 				},
@@ -1984,8 +1978,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 437
+                        "x": 2252,
+                        "y": 920
                       }
                     ]
 				}
@@ -2002,8 +1996,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 487
+                        "x": 2202,
+                        "y": 984
                       }
                     ]
 				},
@@ -2014,8 +2008,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 487
+                        "x": 2252,
+                        "y": 984
                       }
                     ]
 				}
@@ -2032,8 +2026,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 539
+                        "x": 2650,
+                        "y": 152
                       }
                     ]
 				},
@@ -2044,8 +2038,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 539
+                        "x": 2700,
+                        "y": 152
                       }
                     ]
 				}
@@ -2062,8 +2056,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 587
+                        "x": 2650,
+                        "y": 216
                       }
                     ]
 				},
@@ -2074,8 +2068,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 587
+                        "x": 2700,
+                        "y": 216
                       }
                     ]
 				}
@@ -2092,8 +2086,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 637
+                        "x": 2650,
+                        "y": 280
                       }
                     ]
 				},
@@ -2104,8 +2098,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 637
+                        "x": 2700,
+                        "y": 280
                       }
                     ]
 				}
@@ -2122,8 +2116,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 979,
-                        "y": 687
+                        "x": 2650,
+                        "y": 344
                       }
                     ]
 				},
@@ -2134,8 +2128,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1029,
-                        "y": 687
+                        "x": 2700,
+                        "y": 344
                       }
                     ]
 				}
@@ -2152,8 +2146,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 137
+                        "x": 2650,
+                        "y": 408
                       }
                     ]
 				},
@@ -2164,8 +2158,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 137
+                        "x": 2700,
+                        "y": 408
                       }
                     ]
 				}
@@ -2182,8 +2176,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 187
+                        "x": 2650,
+                        "y": 472
                       }
                     ]
 				},
@@ -2194,8 +2188,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 187
+                        "x": 2700,
+                        "y": 472
                       }
                     ]
 				}
@@ -2212,8 +2206,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 237
+                        "x": 2650,
+                        "y": 536
                       }
                     ]
 				},
@@ -2224,8 +2218,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 237
+                        "x": 2700,
+                        "y": 536
                       }
                     ]
 				}
@@ -2242,8 +2236,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 287
+                        "x": 2650,
+                        "y": 600
                       }
                     ]
 				},
@@ -2254,8 +2248,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 287
+                        "x": 2700,
+                        "y": 600
                       }
                     ]
 				}
@@ -2272,8 +2266,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 337
+                        "x": 2650,
+                        "y": 664
                       }
                     ]
 				},
@@ -2284,8 +2278,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 337
+                        "x": 2700,
+                        "y": 664
                       }
                     ]
 				}
@@ -2302,8 +2296,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 387
+                        "x": 2650,
+                        "y": 728
                       }
                     ]
 				},
@@ -2314,8 +2308,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 387
+                        "x": 2700,
+                        "y": 728
                       }
                     ]
 				}
@@ -2332,8 +2326,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 437
+                        "x": 2650,
+                        "y": 792
                       }
                     ]
 				},
@@ -2344,8 +2338,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 437
+                        "x": 2700,
+                        "y": 792
                       }
                     ]
 				}
@@ -2362,8 +2356,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 487
+                        "x": 2650,
+                        "y": 856
                       }
                     ]
 				},
@@ -2374,8 +2368,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 487
+                        "x": 2700,
+                        "y": 856
                       }
                     ]
 				}
@@ -2391,8 +2385,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 539
+                        "x": 2650,
+                        "y": 920
                       }
                     ]
 				},
@@ -2403,8 +2397,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 539
+                        "x": 2700,
+                        "y": 920
                       }
                     ]
 				}
@@ -2421,8 +2415,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 587
+                        "x": 2650,
+                        "y": 984
                       }
                     ]
 				},
@@ -2433,8 +2427,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 587
+                        "x": 2700,
+                        "y": 984
                       }
                     ]
 				}
@@ -2451,8 +2445,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 637
+                        "x": 3098,
+                        "y": 152
                       }
                     ]
 				},
@@ -2463,8 +2457,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 637
+                        "x": 3148,
+                        "y": 152
                       }
                     ]
 				}
@@ -2481,8 +2475,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1139,
-                        "y": 687
+                        "x": 3098,
+                        "y": 216
                       }
                     ]
 				},
@@ -2493,8 +2487,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1189,
-                        "y": 687
+                        "x": 3148,
+                        "y": 216
                       }
                     ]
 				}
@@ -2511,8 +2505,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 137
+                        "x": 3098,
+                        "y": 280
                       }
                     ]
 				},
@@ -2523,8 +2517,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 137
+                        "x": 3148,
+                        "y": 280
                       }
                     ]
 				}
@@ -2541,8 +2535,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 187
+                        "x": 3098,
+                        "y": 344
                       }
                     ]
 				},
@@ -2553,8 +2547,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 187
+                        "x": 3148,
+                        "y": 344
                       }
                     ]
 				}
@@ -2571,8 +2565,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 237
+                        "x": 3098,
+                        "y": 408
                       }
                     ]
 				},
@@ -2583,8 +2577,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 237
+                        "x": 3148,
+                        "y": 408
                       }
                     ]
 				}
@@ -2601,8 +2595,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 287
+                        "x": 3098,
+                        "y": 472
                       }
                     ]
 				},
@@ -2613,8 +2607,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 287
+                        "x": 3148,
+                        "y": 472
                       }
                     ]
 				}
@@ -2631,8 +2625,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 337
+                        "x": 3098,
+                        "y": 536
                       }
                     ]
 				},
@@ -2643,8 +2637,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 337
+                        "x": 3148,
+                        "y": 536
                       }
                     ]
 				}
@@ -2661,8 +2655,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 387
+                        "x": 3098,
+                        "y": 600
                       }
                     ]
 				},
@@ -2673,8 +2667,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 387
+                        "x": 3148,
+                        "y": 600
                       }
                     ]
 				}
@@ -2691,8 +2685,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 437
+                        "x": 3098,
+                        "y": 664
                       }
                     ]
 				},
@@ -2703,8 +2697,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 437
+                        "x": 3148,
+                        "y": 664
                       }
                     ]
 				}
@@ -2720,8 +2714,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 487
+                        "x": 3098,
+                        "y": 728
                       }
                     ]
 				},
@@ -2732,8 +2726,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 487
+                        "x": 3148,
+                        "y": 728
                       }
                     ]
 				}
@@ -2750,8 +2744,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 539
+                        "x": 3098,
+                        "y": 792
                       }
                     ]
 				},
@@ -2762,8 +2756,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 539
+                        "x": 3148,
+                        "y": 792
                       }
                     ]
 				}
@@ -2780,8 +2774,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 587
+                        "x": 3098,
+                        "y": 920
                       }
                     ]
 				},
@@ -2792,8 +2786,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 587
+                        "x": 3148,
+                        "y": 920
                       }
                     ]
 				}
@@ -2810,8 +2804,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 637
+                        "x": 3098,
+                        "y": 856
                       }
                     ]
 				},
@@ -2822,8 +2816,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 637
+                        "x": 3148,
+                        "y": 856
                       }
                     ]
 				}
@@ -2839,8 +2833,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1299,
-                        "y": 687
+                        "x": 3098,
+                        "y": 984
                       }
                     ]
 				},
@@ -2851,8 +2845,8 @@
 					"map_locations":[
                       {
                         "map":"Museum_Donations",
-                        "x": 1349,
-                        "y": 687
+                        "x": 3148,
+                        "y": 984
                       }
                     ]
 				}

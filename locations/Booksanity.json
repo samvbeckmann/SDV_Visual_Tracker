@@ -15,8 +15,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 48
+                        "x": 418,
+                        "y": 162
                       }
                     ]
 				},
@@ -27,8 +27,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 48
+                        "x": 468,
+                        "y": 162
                       }
                     ]
 				}
@@ -45,8 +45,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 96
+                        "x": 418,
+                        "y": 246
                       }
                     ]
 				},
@@ -57,8 +57,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 96
+                        "x": 468,
+                        "y": 246
                       }
                     ]
 				}
@@ -75,8 +75,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 144
+                        "x": 418,
+                        "y": 330
                       }
                     ]
 				},
@@ -87,8 +87,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 144
+                        "x": 468,
+                        "y": 330
                       }
                     ]
 				}
@@ -105,8 +105,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 192
+                        "x": 418,
+                        "y": 414
                       }
                     ]
 				},
@@ -117,8 +117,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 192
+                        "x": 468,
+                        "y": 414
                       }
                     ]
 				}
@@ -135,8 +135,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 240
+                        "x": 418,
+                        "y": 498
                       }
                     ]
 				},
@@ -147,8 +147,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 240
+                        "x": 468,
+                        "y": 498
                       }
                     ]
 				}
@@ -165,8 +165,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 288
+                        "x": 418,
+                        "y": 582
                       }
                     ]
 				},
@@ -177,8 +177,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 288
+                        "x": 468,
+                        "y": 582
                       }
                     ]
 				}
@@ -195,8 +195,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 336
+                        "x": 418,
+                        "y": 666
                       }
                     ]
 				},
@@ -207,8 +207,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 336
+                        "x": 468,
+                        "y": 666
                       }
                     ]
 				}
@@ -225,8 +225,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 384
+                        "x": 418,
+                        "y": 750
                       }
                     ]
 				},
@@ -237,8 +237,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 384
+                        "x": 468,
+                        "y": 750
                       }
                     ]
 				}
@@ -255,8 +255,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 432
+                        "x": 418,
+                        "y": 834
                       }
                     ]
 				},
@@ -267,8 +267,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 432
+                        "x": 468,
+                        "y": 834
                       }
                     ]
 				}
@@ -285,8 +285,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 480
+                        "x": 418,
+                        "y": 918
                       }
                     ]
 				},
@@ -297,8 +297,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 480
+                        "x": 468,
+                        "y": 918
                       }
                     ]
 				}
@@ -315,8 +315,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 528
+                        "x": 418,
+                        "y": 1002
                       }
                     ]
 				},
@@ -327,8 +327,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 528
+                        "x": 468,
+                        "y": 1002
                       }
                     ]
 				}
@@ -345,8 +345,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 576
+                        "x": 418,
+                        "y": 1086
                       }
                     ]
 				},
@@ -357,8 +357,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 576
+                        "x": 468,
+                        "y": 1086
                       }
                     ]
 				}
@@ -375,8 +375,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 169,
-                        "y": 624
+                        "x": 418,
+                        "y": 1170
                       }
                     ]
 				},
@@ -387,8 +387,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 205,
-                        "y": 624
+                        "x": 468,
+                        "y": 1170
                       }
                     ]
 				}
@@ -405,8 +405,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 48
+                        "x": 874,
+                        "y": 162
                       }
                     ]
 				},
@@ -417,8 +417,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 48
+                        "x": 924,
+                        "y": 162
                       }
                     ]
 				}
@@ -435,8 +435,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 96
+                        "x": 874,
+                        "y": 246
                       }
                     ]
 				},
@@ -447,8 +447,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 96
+                        "x": 924,
+                        "y": 246
                       }
                     ]
 				}
@@ -465,8 +465,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 144
+                        "x": 874,
+                        "y": 330
                       }
                     ]
 				},
@@ -477,8 +477,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 144
+                        "x": 924,
+                        "y": 330
                       }
                     ]
 				}
@@ -495,8 +495,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 192
+                        "x": 874,
+                        "y": 414
                       }
                     ]
 				},
@@ -507,8 +507,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 192
+                        "x": 924,
+                        "y": 414
                       }
                     ]
 				}
@@ -525,8 +525,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 240
+                        "x": 874,
+                        "y": 498
                       }
                     ]
 				},
@@ -537,8 +537,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 240
+                        "x": 924,
+                        "y": 498
                       }
                     ]
 				}
@@ -555,8 +555,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 288
+                        "x": 874,
+                        "y": 582
                       }
                     ]
 				},
@@ -567,8 +567,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 288
+                        "x": 924,
+                        "y": 582
                       }
                     ]
 				}
@@ -584,8 +584,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 336
+                        "x": 874,
+                        "y": 666
                       }
                     ]
 				},
@@ -596,8 +596,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 336
+                        "x": 924,
+                        "y": 666
                       }
                     ]
 				}
@@ -613,8 +613,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 384
+                        "x": 874,
+                        "y": 750
                       }
                     ]
 				},
@@ -625,8 +625,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 384
+                        "x": 924,
+                        "y": 750
                       }
                     ]
 				}
@@ -642,8 +642,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 432
+                        "x": 874,
+                        "y": 834
                       }
                     ]
 				},
@@ -654,8 +654,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 432
+                        "x": 924,
+                        "y": 834
                       }
                     ]
 				}
@@ -671,8 +671,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 480
+                        "x": 874,
+                        "y": 918
                       }
                     ]
 				},
@@ -683,8 +683,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 480
+                        "x": 924,
+                        "y": 918
                       }
                     ]
 				}
@@ -700,8 +700,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 528
+                        "x": 874,
+                        "y": 1002
                       }
                     ]
 				},
@@ -712,8 +712,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 528
+                        "x": 924,
+                        "y": 1002
                       }
                     ]
 				}
@@ -729,8 +729,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 576
+                        "x": 874,
+                        "y": 1086
                       }
                     ]
 				},
@@ -741,8 +741,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 576
+                        "x": 924,
+                        "y": 1086
                       }
                     ]
 				}
@@ -758,8 +758,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 395,
-                        "y": 624
+                        "x": 874,
+                        "y": 1170
                       }
                     ]
 				},
@@ -770,8 +770,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 431,
-                        "y": 624
+                        "x": 924,
+                        "y": 1170
                       }
                     ]
 				}
@@ -787,8 +787,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 550
+                        "x": 1090,
+                        "y": 1100
                       }
                     ]
 				},
@@ -799,8 +799,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 500
+                        "x": 1090,
+                        "y": 1000
                       }
                     ]
 				},
@@ -811,8 +811,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 450
+                        "x": 1090,
+                        "y": 900
                       }
                     ]
 				},
@@ -823,8 +823,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 400
+                        "x": 1090,
+                        "y": 800
                       }
                     ]
 				},
@@ -835,8 +835,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 150
+                        "x": 1090,
+                        "y": 300
                       }
                     ]
 				},
@@ -847,8 +847,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 532,
-                        "y": 150
+                        "x": 1184,
+                        "y": 300
                       }
                     ]
 				},
@@ -859,8 +859,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 577,
-                        "y": 150
+                        "x": 1274,
+                        "y": 300
                       }
                     ]
 				},
@@ -871,8 +871,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 622,
-                        "y": 150
+                        "x": 1364,
+                        "y": 300
                       }
                     ]
 				},
@@ -883,8 +883,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 667,
-                        "y": 150
+                        "x": 1454,
+                        "y": 300
                       }
                     ]
 				},
@@ -895,8 +895,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 777,
-                        "y": 150
+                        "x": 1674,
+                        "y": 300
                       }
                     ]
 				},
@@ -907,8 +907,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 822,
-                        "y": 150
+                        "x": 1764,
+                        "y": 300
                       }
                     ]
 				},
@@ -919,8 +919,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 867,
-                        "y": 150
+                        "x": 1854,
+                        "y": 300
                       }
                     ]
 				},
@@ -931,8 +931,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 957,
-                        "y": 150
+                        "x": 2034,
+                        "y": 300
                       }
                     ]
 				},
@@ -943,8 +943,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 1002,
-                        "y": 150
+                        "x": 2124,
+                        "y": 300
                       }
                     ]
 				},
@@ -955,8 +955,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 1047,
-                        "y": 150
+                        "x": 2214,
+                        "y": 300
                       }
                     ]
 				},
@@ -967,8 +967,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 577,
-                        "y": 342
+                        "x": 1274,
+                        "y": 684
                       }
                     ]
 				},
@@ -979,8 +979,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 622,
-                        "y": 342
+                        "x": 1364,
+                        "y": 684
                       }
                     ]
 				},
@@ -991,8 +991,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 667,
-                        "y": 342
+                        "x": 1454,
+                        "y": 684
                       }
                     ]
 				},
@@ -1003,8 +1003,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 350
+                        "x": 1090,
+                        "y": 700
                       }
                     ]
 				},
@@ -1015,8 +1015,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 300
+                        "x": 1090,
+                        "y": 600
                       }
                     ]
 				},
@@ -1027,8 +1027,8 @@
 					"map_locations":[
                       {
                         "map":"Booksanity",
-                        "x": 485,
-                        "y": 250
+                        "x": 1090,
+                        "y": 500
                       }
                     ]
 				}

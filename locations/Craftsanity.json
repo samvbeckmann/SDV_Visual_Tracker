@@ -21,8 +21,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 40
+                                "x": 90,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -41,8 +41,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 40
+                                "x": 502,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -61,8 +61,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 40
+                                "x": 914,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -81,8 +81,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 40
+                                "x": 1326,
+                                "y": 150
                             }
                         ]
                     },
@@ -100,8 +100,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 68
+                                "x": 90,
+                                "y": 210
                             }
                         ]
                     },
@@ -119,8 +119,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 68
+                                "x": 502,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -139,8 +139,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 68
+                                "x": 914,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -159,8 +159,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 68
+                                "x": 1326,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -179,8 +179,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 96
+                                "x": 90,
+                                "y": 270
                             }
                         ]
                     },
@@ -198,8 +198,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 96
+                                "x": 502,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -218,8 +218,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 96
+                                "x": 914,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -238,8 +238,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 96
+                                "x": 1326,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -258,8 +258,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 124
+                                "x": 90,
+                                "y": 330
                             }
                         ]
                     },
@@ -277,8 +277,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 124
+                                "x": 502,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -297,8 +297,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 124
+                                "x": 914,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -317,8 +317,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 124
+                                "x": 1326,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -337,8 +337,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 152
+                                "x": 90,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -357,8 +357,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 152
+                                "x": 502,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -377,8 +377,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 152
+                                "x": 914,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -397,8 +397,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 152
+                                "x": 1326,
+                                "y": 390
                             }
                         ]
                     },
@@ -416,8 +416,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 180
+                                "x": 90,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -436,8 +436,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 180
+                                "x": 502,
+                                "y": 450
                             }
                         ]
                     },
@@ -455,8 +455,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 180
+                                "x": 914,
+                                "y": 450
                             }
                         ]
                     },
@@ -474,8 +474,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 180
+                                "x": 1326,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -494,8 +494,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 208
+                                "x": 90,
+                                "y": 510
                             }
                         ]
                     },
@@ -513,8 +513,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 208
+                                "x": 502,
+                                "y": 510
                             }
                         ]
                     },
@@ -532,8 +532,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 208
+                                "x": 914,
+                                "y": 510
                             }
                         ],
                         "access_rules": []
@@ -552,8 +552,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 208
+                                "x": 1326,
+                                "y": 510
                             }
                         ]
                     },
@@ -571,8 +571,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 236
+                                "x": 90,
+                                "y": 570
                             }
                         ],
                         "access_rules": []
@@ -591,8 +591,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 236
+                                "x": 502,
+                                "y": 570
                             }
                         ]
                     },
@@ -610,8 +610,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 236
+                                "x": 914,
+                                "y": 570
                             }
                         ],
                         "access_rules": []
@@ -630,8 +630,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 236
+                                "x": 1326,
+                                "y": 570
                             }
                         ],
                         "access_rules": []
@@ -650,8 +650,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 264
+                                "x": 90,
+                                "y": 630
                             }
                         ],
                         "access_rules": []
@@ -670,8 +670,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 264
+                                "x": 502,
+                                "y": 630
                             }
                         ]
                     },
@@ -689,8 +689,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 264
+                                "x": 914,
+                                "y": 630
                             }
                         ]
                     },
@@ -708,8 +708,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 264
+                                "x": 1326,
+                                "y": 630
                             }
                         ]
                     },
@@ -727,8 +727,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 292
+                                "x": 90,
+                                "y": 690
                             }
                         ]
                     },
@@ -746,8 +746,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 292
+                                "x": 502,
+                                "y": 690
                             }
                         ]
                     },
@@ -765,8 +765,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 292
+                                "x": 914,
+                                "y": 690
                             }
                         ]
                     },
@@ -784,8 +784,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 292
+                                "x": 1326,
+                                "y": 690
                             }
                         ],
                         "access_rules": []
@@ -804,8 +804,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 320
+                                "x": 90,
+                                "y": 750
                             }
                         ]
                     },
@@ -823,8 +823,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 320
+                                "x": 502,
+                                "y": 750
                             }
                         ]
                     },
@@ -842,8 +842,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 320
+                                "x": 914,
+                                "y": 750
                             }
                         ],
                         "access_rules": []
@@ -862,8 +862,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 320
+                                "x": 1326,
+                                "y": 750
                             }
                         ]
                     },
@@ -881,8 +881,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 348
+                                "x": 90,
+                                "y": 810
                             }
                         ]
                     },
@@ -900,8 +900,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 348
+                                "x": 502,
+                                "y": 810
                             }
                         ]
                     },
@@ -919,8 +919,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 348
+                                "x": 914,
+                                "y": 810
                             }
                         ]
                     },
@@ -938,8 +938,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 348
+                                "x": 1326,
+                                "y": 810
                             }
                         ]
                     },
@@ -957,8 +957,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 376
+                                "x": 90,
+                                "y": 870
                             }
                         ]
                     },
@@ -976,8 +976,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 376
+                                "x": 502,
+                                "y": 870
                             }
                         ]
                     },
@@ -995,8 +995,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 376
+                                "x": 914,
+                                "y": 870
                             }
                         ]
                     },
@@ -1014,8 +1014,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 376
+                                "x": 1326,
+                                "y": 870
                             }
                         ],
                         "access_rules": []
@@ -1034,8 +1034,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 404
+                                "x": 90,
+                                "y": 930
                             }
                         ],
                         "access_rules": []
@@ -1054,8 +1054,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 404
+                                "x": 502,
+                                "y": 930
                             }
                         ]
                     },
@@ -1073,8 +1073,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 404
+                                "x": 914,
+                                "y": 930
                             }
                         ],
                         "access_rules": []
@@ -1093,8 +1093,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 404
+                                "x": 1326,
+                                "y": 930
                             }
                         ],
                         "access_rules": []
@@ -1113,8 +1113,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 432
+                                "x": 90,
+                                "y": 990
                             }
                         ],
                         "access_rules": []
@@ -1133,8 +1133,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 432
+                                "x": 502,
+                                "y": 990
                             }
                         ],
                         "access_rules": []
@@ -1153,8 +1153,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 432
+                                "x": 914,
+                                "y": 990
                             }
                         ],
                         "access_rules": []
@@ -1173,8 +1173,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 432
+                                "x": 1326,
+                                "y": 990
                             }
                         ],
                         "access_rules": []
@@ -1193,8 +1193,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 460
+                                "x": 90,
+                                "y": 1050
                             }
                         ]
                     },
@@ -1212,8 +1212,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 460
+                                "x": 502,
+                                "y": 1050
                             }
                         ],
                         "access_rules": []
@@ -1232,8 +1232,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 460
+                                "x": 914,
+                                "y": 1050
                             }
                         ],
                         "access_rules": []
@@ -1252,8 +1252,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 460
+                                "x": 1326,
+                                "y": 1050
                             }
                         ],
                         "access_rules": []
@@ -1272,8 +1272,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 488
+                                "x": 90,
+                                "y": 1110
                             }
                         ],
                         "access_rules": []
@@ -1292,8 +1292,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 488
+                                "x": 502,
+                                "y": 1110
                             }
                         ],
                         "access_rules": []
@@ -1312,8 +1312,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 488
+                                "x": 914,
+                                "y": 1110
                             }
                         ],
                         "access_rules": []
@@ -1332,8 +1332,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 488
+                                "x": 1326,
+                                "y": 1110
                             }
                         ],
                         "access_rules": []
@@ -1352,8 +1352,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 516
+                                "x": 90,
+                                "y": 1170
                             }
                         ]
                     },
@@ -1371,8 +1371,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 516
+                                "x": 502,
+                                "y": 1170
                             }
                         ],
                         "access_rules": []
@@ -1391,8 +1391,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 516
+                                "x": 914,
+                                "y": 1170
                             }
                         ],
                         "access_rules": []
@@ -1411,8 +1411,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 516
+                                "x": 1326,
+                                "y": 1170
                             }
                         ],
                         "access_rules": []
@@ -1431,8 +1431,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 544
+                                "x": 90,
+                                "y": 1230
                             }
                         ],
                         "access_rules": []
@@ -1451,8 +1451,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 544
+                                "x": 502,
+                                "y": 1230
                             }
                         ]
                     },
@@ -1470,8 +1470,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 544
+                                "x": 914,
+                                "y": 1230
                             }
                         ]
                     },
@@ -1489,8 +1489,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 544
+                                "x": 1326,
+                                "y": 1230
                             }
                         ],
                         "access_rules": []
@@ -1509,8 +1509,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 572
+                                "x": 90,
+                                "y": 1290
                             }
                         ],
                         "access_rules": []
@@ -1529,8 +1529,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 572
+                                "x": 502,
+                                "y": 1290
                             }
                         ],
                         "access_rules": []
@@ -1549,8 +1549,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 572
+                                "x": 914,
+                                "y": 1290
                             }
                         ]
                     },
@@ -1568,8 +1568,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 572
+                                "x": 1326,
+                                "y": 1290
                             }
                         ]
                     },
@@ -1587,8 +1587,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 600
+                                "x": 90,
+                                "y": 1350
                             }
                         ],
                         "access_rules": []
@@ -1607,8 +1607,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 600
+                                "x": 502,
+                                "y": 1350
                             }
                         ]
                     },
@@ -1626,8 +1626,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 600
+                                "x": 914,
+                                "y": 1350
                             }
                         ]
                     },
@@ -1645,8 +1645,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 600
+                                "x": 1326,
+                                "y": 1350
                             }
                         ]
                     },
@@ -1664,8 +1664,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 628
+                                "x": 90,
+                                "y": 1410
                             }
                         ]
                     },
@@ -1683,8 +1683,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 628
+                                "x": 502,
+                                "y": 1410
                             }
                         ]
                     },
@@ -1702,8 +1702,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 628
+                                "x": 914,
+                                "y": 1410
                             }
                         ]
                     },
@@ -1721,8 +1721,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 628
+                                "x": 1326,
+                                "y": 1410
                             }
                         ]
                     },
@@ -1740,8 +1740,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 656
+                                "x": 90,
+                                "y": 1470
                             }
                         ]
                     },
@@ -1759,8 +1759,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 656
+                                "x": 502,
+                                "y": 1470
                             }
                         ]
                     },
@@ -1778,8 +1778,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 656
+                                "x": 914,
+                                "y": 1470
                             }
                         ]
                     },
@@ -1797,8 +1797,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 656
+                                "x": 1326,
+                                "y": 1470
                             }
                         ]
                     },
@@ -1816,8 +1816,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 684
+                                "x": 90,
+                                "y": 1530
                             }
                         ]
                     },
@@ -1835,8 +1835,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 684
+                                "x": 502,
+                                "y": 1530
                             }
                         ]
                     },
@@ -1854,8 +1854,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 684
+                                "x": 914,
+                                "y": 1530
                             }
                         ]
                     },
@@ -1873,8 +1873,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 684
+                                "x": 1326,
+                                "y": 1530
                             }
                         ],
                         "access_rules": []
@@ -1893,8 +1893,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 712
+                                "x": 90,
+                                "y": 1590
                             }
                         ],
                         "access_rules": []
@@ -1913,8 +1913,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 712
+                                "x": 502,
+                                "y": 1590
                             }
                         ]
                     },
@@ -1932,8 +1932,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 712
+                                "x": 914,
+                                "y": 1590
                             }
                         ]
                     },
@@ -1951,8 +1951,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 712
+                                "x": 1326,
+                                "y": 1590
                             }
                         ]
                     },
@@ -1970,8 +1970,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 740
+                                "x": 90,
+                                "y": 1650
                             }
                         ],
                         "access_rules": []
@@ -1990,8 +1990,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 740
+                                "x": 502,
+                                "y": 1650
                             }
                         ]
                     },
@@ -2009,8 +2009,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 740
+                                "x": 914,
+                                "y": 1650
                             }
                         ],
                         "access_rules": []
@@ -2029,8 +2029,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 740
+                                "x": 1326,
+                                "y": 1650
                             }
                         ],
                         "access_rules": []
@@ -2049,8 +2049,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 768
+                                "x": 90,
+                                "y": 1710
                             }
                         ],
                         "access_rules": []
@@ -2069,8 +2069,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 768
+                                "x": 502,
+                                "y": 1710
                             }
                         ],
                         "access_rules": []
@@ -2089,8 +2089,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 768
+                                "x": 914,
+                                "y": 1710
                             }
                         ]
                     },
@@ -2108,8 +2108,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 768
+                                "x": 1326,
+                                "y": 1710
                             }
                         ],
                         "access_rules": []
@@ -2128,8 +2128,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 796
+                                "x": 90,
+                                "y": 1770
                             }
                         ],
                         "access_rules": []
@@ -2148,8 +2148,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 796
+                                "x": 502,
+                                "y": 1770
                             }
                         ]
                     },
@@ -2167,8 +2167,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 796
+                                "x": 914,
+                                "y": 1770
                             }
                         ]
                     },
@@ -2186,8 +2186,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 796
+                                "x": 1326,
+                                "y": 1770
                             }
                         ]
                     },
@@ -2205,8 +2205,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 824
+                                "x": 90,
+                                "y": 1830
                             }
                         ]
                     },
@@ -2224,8 +2224,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 824
+                                "x": 502,
+                                "y": 1830
                             }
                         ]
                     },
@@ -2243,8 +2243,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 824
+                                "x": 914,
+                                "y": 1830
                             }
                         ]
                     },
@@ -2262,8 +2262,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 824
+                                "x": 1326,
+                                "y": 1830
                             }
                         ]
                     },
@@ -2281,8 +2281,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 852
+                                "x": 90,
+                                "y": 1890
                             }
                         ]
                     },
@@ -2300,8 +2300,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 852
+                                "x": 502,
+                                "y": 1890
                             }
                         ]
                     },
@@ -2319,8 +2319,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 852
+                                "x": 914,
+                                "y": 1890
                             }
                         ]
                     },
@@ -2338,8 +2338,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 852
+                                "x": 1326,
+                                "y": 1890
                             }
                         ],
                         "access_rules": []
@@ -2358,8 +2358,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 880
+                                "x": 90,
+                                "y": 1950
                             }
                         ]
                     },
@@ -2377,8 +2377,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 880
+                                "x": 502,
+                                "y": 1950
                             }
                         ],
                         "access_rules": []
@@ -2397,8 +2397,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 880
+                                "x": 914,
+                                "y": 1950
                             }
                         ],
                         "access_rules": []
@@ -2417,8 +2417,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 880
+                                "x": 1326,
+                                "y": 1950
                             }
                         ],
                         "access_rules": []
@@ -2437,8 +2437,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 908
+                                "x": 90,
+                                "y": 2010
                             }
                         ],
                         "access_rules": []
@@ -2457,8 +2457,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 908
+                                "x": 502,
+                                "y": 2010
                             }
                         ]
                     },
@@ -2476,8 +2476,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 908
+                                "x": 914,
+                                "y": 2010
                             }
                         ]
                     },
@@ -2495,8 +2495,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 908
+                                "x": 1326,
+                                "y": 2010
                             }
                         ]
                     },
@@ -2514,8 +2514,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 936
+                                "x": 90,
+                                "y": 2070
                             }
                         ]
                     },
@@ -2533,8 +2533,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 936
+                                "x": 502,
+                                "y": 2070
                             }
                         ],
                         "access_rules": []
@@ -2553,8 +2553,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 936
+                                "x": 914,
+                                "y": 2070
                             }
                         ]
                     },
@@ -2572,8 +2572,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 936
+                                "x": 1326,
+                                "y": 2070
                             }
                         ]
                     },
@@ -2591,8 +2591,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 964
+                                "x": 90,
+                                "y": 2130
                             }
                         ]
                     },
@@ -2610,8 +2610,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 964
+                                "x": 502,
+                                "y": 2130
                             }
                         ],
                         "access_rules": []
@@ -2630,8 +2630,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 964
+                                "x": 914,
+                                "y": 2130
                             }
                         ],
                         "access_rules": []
@@ -2650,8 +2650,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 964
+                                "x": 1326,
+                                "y": 2130
                             }
                         ],
                         "access_rules": []
@@ -2670,8 +2670,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 992
+                                "x": 90,
+                                "y": 2190
                             }
                         ],
                         "access_rules": []
@@ -2690,8 +2690,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 992
+                                "x": 502,
+                                "y": 2190
                             }
                         ],
                         "access_rules": []
@@ -2710,8 +2710,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 992
+                                "x": 914,
+                                "y": 2190
                             }
                         ],
                         "access_rules": []
@@ -2730,8 +2730,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 992
+                                "x": 1326,
+                                "y": 2190
                             }
                         ],
                         "access_rules": []
@@ -2750,8 +2750,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1020
+                                "x": 90,
+                                "y": 2250
                             }
                         ]
                     },
@@ -2769,8 +2769,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1020
+                                "x": 502,
+                                "y": 2250
                             }
                         ]
                     },
@@ -2788,8 +2788,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1020
+                                "x": 914,
+                                "y": 2250
                             }
                         ],
                         "access_rules": []
@@ -2808,8 +2808,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1020
+                                "x": 1326,
+                                "y": 2250
                             }
                         ],
                         "access_rules": []
@@ -2828,8 +2828,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1048
+                                "x": 90,
+                                "y": 2310
                             }
                         ],
                         "access_rules": []
@@ -2848,8 +2848,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1048
+                                "x": 502,
+                                "y": 2310
                             }
                         ],
                         "access_rules": []
@@ -2868,8 +2868,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1048
+                                "x": 914,
+                                "y": 2310
                             }
                         ],
                         "access_rules": []
@@ -2888,8 +2888,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1048
+                                "x": 1326,
+                                "y": 2310
                             }
                         ],
                         "access_rules": []
@@ -2908,8 +2908,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1076
+                                "x": 90,
+                                "y": 2370
                             }
                         ],
                         "access_rules": []
@@ -2928,8 +2928,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1076
+                                "x": 502,
+                                "y": 2370
                             }
                         ],
                         "access_rules": []
@@ -2944,13 +2944,6 @@
                         ],
                         "visibility_rules": [
                             "774402,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1076
-                            }
                         ]
                     },
                     {
@@ -2963,13 +2956,6 @@
                         ],
                         "visibility_rules": [
                             "774403,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1076
-                            }
                         ]
                     },
                     {
@@ -2982,13 +2968,6 @@
                         ],
                         "visibility_rules": [
                             "774404,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1104
-                            }
                         ]
                     },
                     {
@@ -3001,13 +2980,6 @@
                         ],
                         "visibility_rules": [
                             "774405,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1104
-                            }
                         ]
                     },
                     {
@@ -3020,13 +2992,6 @@
                         ],
                         "visibility_rules": [
                             "774406,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1104
-                            }
                         ]
                     },
                     {
@@ -3039,13 +3004,6 @@
                         ],
                         "visibility_rules": [
                             "774407,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1104
-                            }
                         ]
                     },
                     {
@@ -3058,13 +3016,6 @@
                         ],
                         "visibility_rules": [
                             "774408,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1132
-                            }
                         ]
                     },
                     {
@@ -3077,13 +3028,6 @@
                         ],
                         "visibility_rules": [
                             "774409,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1132
-                            }
                         ]
                     },
                     {
@@ -3096,13 +3040,6 @@
                         ],
                         "visibility_rules": [
                             "774410,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1132
-                            }
                         ]
                     },
                     {
@@ -3115,13 +3052,6 @@
                         ],
                         "visibility_rules": [
                             "774411,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1132
-                            }
                         ]
                     },
                     {
@@ -3134,13 +3064,6 @@
                         ],
                         "visibility_rules": [
                             "774412,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1160
-                            }
                         ]
                     },
                     {
@@ -3153,13 +3076,6 @@
                         ],
                         "visibility_rules": [
                             "774413,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1160
-                            }
                         ]
                     },
                     {
@@ -3172,13 +3088,6 @@
                         ],
                         "visibility_rules": [
                             "774414,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1160
-                            }
                         ]
                     },
                     {
@@ -3191,13 +3100,6 @@
                         ],
                         "visibility_rules": [
                             "774415,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1160
-                            }
                         ]
                     },
                     {
@@ -3210,13 +3112,6 @@
                         ],
                         "visibility_rules": [
                             "774416,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1188
-                            }
                         ]
                     },
                     {
@@ -3229,13 +3124,6 @@
                         ],
                         "visibility_rules": [
                             "774417,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1188
-                            }
                         ]
                     },
                     {
@@ -3248,13 +3136,6 @@
                         ],
                         "visibility_rules": [
                             "774418,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1188
-                            }
                         ]
                     },
                     {
@@ -3267,13 +3148,6 @@
                         ],
                         "visibility_rules": [
                             "774419,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1188
-                            }
                         ]
                     },
                     {
@@ -3286,13 +3160,6 @@
                         ],
                         "visibility_rules": [
                             "774420,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1216
-                            }
                         ]
                     },
                     {
@@ -3305,13 +3172,6 @@
                         ],
                         "visibility_rules": [
                             "774421,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1216
-                            }
                         ]
                     },
                     {
@@ -3324,13 +3184,6 @@
                         ],
                         "visibility_rules": [
                             "774422,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1216
-                            }
                         ]
                     },
                     {
@@ -3343,13 +3196,6 @@
                         ],
                         "visibility_rules": [
                             "774423,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1216
-                            }
                         ]
                     },
                     {
@@ -3362,13 +3208,6 @@
                         ],
                         "visibility_rules": [
                             "774424,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1244
-                            }
                         ]
                     },
                     {
@@ -3381,13 +3220,6 @@
                         ],
                         "visibility_rules": [
                             "774425,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1244
-                            }
                         ]
                     },
                     {
@@ -3400,13 +3232,6 @@
                         ],
                         "visibility_rules": [
                             "774426,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1244
-                            }
                         ]
                     },
                     {
@@ -3419,13 +3244,6 @@
                         ],
                         "visibility_rules": [
                             "774427,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1244
-                            }
                         ]
                     },
                     {
@@ -3438,13 +3256,6 @@
                         ],
                         "visibility_rules": [
                             "774428,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1272
-                            }
                         ]
                     },
                     {
@@ -3457,13 +3268,6 @@
                         ],
                         "visibility_rules": [
                             "774429,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1272
-                            }
                         ]
                     },
                     {
@@ -3476,13 +3280,6 @@
                         ],
                         "visibility_rules": [
                             "774430,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1272
-                            }
                         ]
                     },
                     {
@@ -3495,13 +3292,6 @@
                         ],
                         "visibility_rules": [
                             "774431,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1272
-                            }
                         ]
                     },
                     {
@@ -3514,13 +3304,6 @@
                         ],
                         "visibility_rules": [
                             "774432,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1300
-                            }
                         ]
                     },
                     {
@@ -3533,13 +3316,6 @@
                         ],
                         "visibility_rules": [
                             "774433,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1300
-                            }
                         ]
                     },
                     {
@@ -3552,13 +3328,6 @@
                         ],
                         "visibility_rules": [
                             "774434,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1300
-                            }
                         ]
                     },
                     {
@@ -3571,13 +3340,6 @@
                         ],
                         "visibility_rules": [
                             "774435,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1300
-                            }
                         ]
                     },
                     {
@@ -3590,13 +3352,6 @@
                         ],
                         "visibility_rules": [
                             "774440,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1328
-                            }
                         ]
                     },
                     {
@@ -3609,13 +3364,6 @@
                         ],
                         "visibility_rules": [
                             "774441,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1328
-                            }
                         ]
                     },
                     {
@@ -3628,13 +3376,6 @@
                         ],
                         "visibility_rules": [
                             "774442,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1328
-                            }
                         ]
                     },
                     {
@@ -3647,13 +3388,6 @@
                         ],
                         "visibility_rules": [
                             "774443,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1328
-                            }
                         ]
                     }
                 ]
@@ -3675,8 +3409,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1392
+                                "x": 90,
+                                "y": 2522
                             }
                         ]
                     },
@@ -3694,8 +3428,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1392
+                                "x": 502,
+                                "y": 2522
                             }
                         ]
                     },
@@ -3713,8 +3447,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1392
+                                "x": 914,
+                                "y": 2522
                             }
                         ]
                     },
@@ -3732,8 +3466,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1392
+                                "x": 1326,
+                                "y": 2522
                             }
                         ]
                     },
@@ -3751,8 +3485,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1420
+                                "x": 90,
+                                "y": 2582
                             }
                         ]
                     },
@@ -3770,8 +3504,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1420
+                                "x": 502,
+                                "y": 2582
                             }
                         ]
                     },
@@ -3789,8 +3523,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1420
+                                "x": 914,
+                                "y": 2582
                             }
                         ]
                     },
@@ -3808,8 +3542,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1420
+                                "x": 1326,
+                                "y": 2582
                             }
                         ]
                     },
@@ -3827,8 +3561,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1448
+                                "x": 90,
+                                "y": 2642
                             }
                         ]
                     },
@@ -3846,8 +3580,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1448
+                                "x": 502,
+                                "y": 2642
                             }
                         ],
                         "access_rules": []
@@ -3866,8 +3600,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1448
+                                "x": 914,
+                                "y": 2642
                             }
                         ],
                         "access_rules": []
@@ -3886,8 +3620,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1448
+                                "x": 1326,
+                                "y": 2642
                             }
                         ],
                         "access_rules": []
@@ -3906,8 +3640,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1476
+                                "x": 90,
+                                "y": 2702
                             }
                         ],
                         "access_rules": []
@@ -3926,8 +3660,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1476
+                                "x": 502,
+                                "y": 2702
                             }
                         ]
                     },
@@ -3945,8 +3679,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1476
+                                "x": 914,
+                                "y": 2702
                             }
                         ]
                     },
@@ -3964,8 +3698,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1476
+                                "x": 1326,
+                                "y": 2702
                             }
                         ]
                     },
@@ -3983,8 +3717,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1504
+                                "x": 90,
+                                "y": 2762
                             }
                         ]
                     },
@@ -4002,8 +3736,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1504
+                                "x": 502,
+                                "y": 2762
                             }
                         ]
                     },
@@ -4021,8 +3755,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1504
+                                "x": 914,
+                                "y": 2762
                             }
                         ]
                     },
@@ -4040,8 +3774,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1504
+                                "x": 1326,
+                                "y": 2762
                             }
                         ]
                     },
@@ -4059,8 +3793,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1532
+                                "x": 90,
+                                "y": 2822
                             }
                         ]
                     },
@@ -4078,8 +3812,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1532
+                                "x": 502,
+                                "y": 2822
                             }
                         ]
                     },
@@ -4097,8 +3831,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1532
+                                "x": 914,
+                                "y": 2822
                             }
                         ]
                     },
@@ -4116,8 +3850,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1532
+                                "x": 1326,
+                                "y": 2822
                             }
                         ]
                     },
@@ -4135,8 +3869,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1560
+                                "x": 90,
+                                "y": 2882
                             }
                         ],
                         "access_rules": []
@@ -4155,8 +3889,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1560
+                                "x": 502,
+                                "y": 2882
                             }
                         ],
                         "access_rules": []
@@ -4175,8 +3909,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1560
+                                "x": 914,
+                                "y": 2882
                             }
                         ]
                     },
@@ -4194,8 +3928,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1560
+                                "x": 1326,
+                                "y": 2882
                             }
                         ]
                     },
@@ -4213,8 +3947,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1588
+                                "x": 90,
+                                "y": 2942
                             }
                         ],
                         "access_rules": []
@@ -4233,8 +3967,8 @@
                         "map_locations": [
                             {
                                 "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1588
+                                "x": 502,
+                                "y": 2942
                             }
                         ]
                     },
@@ -4248,13 +3982,6 @@
                         ],
                         "visibility_rules": [
                             "774452,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1588
-                            }
                         ]
                     },
                     {
@@ -4267,13 +3994,6 @@
                         ],
                         "visibility_rules": [
                             "774453,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1588
-                            }
                         ]
                     },
                     {
@@ -4286,13 +4006,6 @@
                         ],
                         "visibility_rules": [
                             "774454,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1616
-                            }
                         ]
                     },
                     {
@@ -4305,13 +4018,6 @@
                         ],
                         "visibility_rules": [
                             "774455,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1616
-                            }
                         ]
                     },
                     {
@@ -4324,13 +4030,6 @@
                         ],
                         "visibility_rules": [
                             "774616,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1616
-                            }
                         ]
                     },
                     {
@@ -4343,13 +4042,6 @@
                         ],
                         "visibility_rules": [
                             "774617,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1616
-                            }
                         ]
                     },
                     {
@@ -4362,13 +4054,6 @@
                         ],
                         "visibility_rules": [
                             "774618,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1644
-                            }
                         ]
                     },
                     {
@@ -4381,13 +4066,6 @@
                         ],
                         "visibility_rules": [
                             "774619,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 220,
-                                "y": 1644
-                            }
                         ]
                     },
                     {
@@ -4400,13 +4078,6 @@
                         ],
                         "visibility_rules": [
                             "774620,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 420,
-                                "y": 1644
-                            }
                         ]
                     },
                     {
@@ -4419,13 +4090,6 @@
                         ],
                         "visibility_rules": [
                             "774621,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 620,
-                                "y": 1644
-                            }
                         ]
                     },
                     {
@@ -4438,13 +4102,6 @@
                         ],
                         "visibility_rules": [
                             "774622,craftsanity_on"
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "Craftsanity",
-                                "x": 20,
-                                "y": 1672
-                            }
                         ]
                     }
                 ]

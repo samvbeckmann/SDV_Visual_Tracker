@@ -21,8 +21,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 40
+                                "x": 90,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -41,8 +41,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 40
+                                "x": 502,
+                                "y": 150
                             }
                         ]
                     },
@@ -60,8 +60,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 40
+                                "x": 914,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -80,8 +80,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 40
+                                "x": 1326,
+                                "y": 150
                             }
                         ],
                         "access_rules": []
@@ -100,8 +100,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 68
+                                "x": 90,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -120,8 +120,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 68
+                                "x": 502,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -140,8 +140,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 68
+                                "x": 914,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -160,8 +160,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 68
+                                "x": 1326,
+                                "y": 210
                             }
                         ],
                         "access_rules": []
@@ -180,8 +180,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 96
+                                "x": 90,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -200,8 +200,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 96
+                                "x": 502,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -220,8 +220,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 96
+                                "x": 914,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -240,8 +240,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 96
+                                "x": 1326,
+                                "y": 270
                             }
                         ],
                         "access_rules": []
@@ -260,8 +260,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 124
+                                "x": 90,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -280,8 +280,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 124
+                                "x": 502,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -300,8 +300,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 124
+                                "x": 914,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -320,8 +320,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 124
+                                "x": 1326,
+                                "y": 330
                             }
                         ],
                         "access_rules": []
@@ -340,8 +340,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 152
+                                "x": 90,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -360,8 +360,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 152
+                                "x": 502,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -380,8 +380,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 152
+                                "x": 914,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -400,8 +400,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 152
+                                "x": 1326,
+                                "y": 390
                             }
                         ],
                         "access_rules": []
@@ -420,8 +420,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 180
+                                "x": 90,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -440,8 +440,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 180
+                                "x": 502,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -460,8 +460,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 180
+                                "x": 914,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -480,8 +480,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 180
+                                "x": 1326,
+                                "y": 450
                             }
                         ],
                         "access_rules": []
@@ -500,8 +500,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 208
+                                "x": 90,
+                                "y": 510
                             }
                         ],
                         "access_rules": []
@@ -520,8 +520,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 208
+                                "x": 502,
+                                "y": 510
                             }
                         ],
                         "access_rules": []
@@ -540,8 +540,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 208
+                                "x": 914,
+                                "y": 510
                             }
                         ],
                         "access_rules": []
@@ -560,8 +560,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 208
+                                "x": 1326,
+                                "y": 510
                             }
                         ],
                         "access_rules": []
@@ -585,8 +585,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 272
+                                "x": 90,
+                                "y": 662
                             }
                         ]
                     },
@@ -604,8 +604,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 272
+                                "x": 502,
+                                "y": 662
                             }
                         ]
                     },
@@ -623,8 +623,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 272
+                                "x": 914,
+                                "y": 662
                             }
                         ]
                     },
@@ -642,8 +642,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 272
+                                "x": 1326,
+                                "y": 662
                             }
                         ]
                     },
@@ -661,8 +661,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 300
+                                "x": 90,
+                                "y": 722
                             }
                         ]
                     },
@@ -680,8 +680,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 300
+                                "x": 502,
+                                "y": 722
                             }
                         ]
                     },
@@ -699,8 +699,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 300
+                                "x": 914,
+                                "y": 722
                             }
                         ]
                     },
@@ -718,8 +718,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 300
+                                "x": 1326,
+                                "y": 722
                             }
                         ]
                     },
@@ -737,8 +737,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 328
+                                "x": 90,
+                                "y": 782
                             }
                         ]
                     },
@@ -756,8 +756,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 328
+                                "x": 502,
+                                "y": 782
                             }
                         ]
                     },
@@ -775,8 +775,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 328
+                                "x": 914,
+                                "y": 782
                             }
                         ]
                     }
@@ -799,8 +799,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 392
+                                "x": 90,
+                                "y": 934
                             }
                         ]
                     },
@@ -818,8 +818,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 392
+                                "x": 502,
+                                "y": 934
                             }
                         ]
                     },
@@ -837,8 +837,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 392
+                                "x": 914,
+                                "y": 934
                             }
                         ]
                     },
@@ -856,8 +856,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 392
+                                "x": 1326,
+                                "y": 934
                             }
                         ]
                     },
@@ -875,8 +875,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 420
+                                "x": 90,
+                                "y": 994
                             }
                         ]
                     },
@@ -894,8 +894,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 420
+                                "x": 502,
+                                "y": 994
                             }
                         ]
                     },
@@ -913,8 +913,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 420
+                                "x": 914,
+                                "y": 994
                             }
                         ]
                     },
@@ -932,8 +932,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 420
+                                "x": 1326,
+                                "y": 994
                             }
                         ]
                     },
@@ -951,8 +951,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 448
+                                "x": 90,
+                                "y": 1054
                             }
                         ]
                     },
@@ -970,8 +970,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 448
+                                "x": 502,
+                                "y": 1054
                             }
                         ]
                     },
@@ -989,8 +989,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 448
+                                "x": 914,
+                                "y": 1054
                             }
                         ]
                     },
@@ -1008,8 +1008,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 448
+                                "x": 1326,
+                                "y": 1054
                             }
                         ]
                     },
@@ -1027,8 +1027,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 476
+                                "x": 90,
+                                "y": 1114
                             }
                         ]
                     },
@@ -1046,8 +1046,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 476
+                                "x": 502,
+                                "y": 1114
                             }
                         ]
                     },
@@ -1065,8 +1065,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 476
+                                "x": 914,
+                                "y": 1114
                             }
                         ]
                     },
@@ -1084,8 +1084,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 476
+                                "x": 1326,
+                                "y": 1114
                             }
                         ]
                     },
@@ -1103,8 +1103,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 504
+                                "x": 90,
+                                "y": 1174
                             }
                         ]
                     },
@@ -1122,8 +1122,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 504
+                                "x": 502,
+                                "y": 1174
                             }
                         ]
                     },
@@ -1141,8 +1141,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 504
+                                "x": 914,
+                                "y": 1174
                             }
                         ]
                     },
@@ -1160,8 +1160,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 504
+                                "x": 1326,
+                                "y": 1174
                             }
                         ]
                     },
@@ -1179,8 +1179,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 532
+                                "x": 90,
+                                "y": 1234
                             }
                         ]
                     },
@@ -1198,8 +1198,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 532
+                                "x": 502,
+                                "y": 1234
                             }
                         ]
                     },
@@ -1217,8 +1217,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 532
+                                "x": 914,
+                                "y": 1234
                             }
                         ]
                     },
@@ -1236,8 +1236,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 532
+                                "x": 1326,
+                                "y": 1234
                             }
                         ]
                     },
@@ -1255,8 +1255,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 560
+                                "x": 90,
+                                "y": 1294
                             }
                         ]
                     },
@@ -1274,8 +1274,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 560
+                                "x": 502,
+                                "y": 1294
                             }
                         ]
                     },
@@ -1293,8 +1293,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 560
+                                "x": 914,
+                                "y": 1294
                             }
                         ]
                     },
@@ -1312,8 +1312,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 560
+                                "x": 1326,
+                                "y": 1294
                             }
                         ]
                     },
@@ -1331,8 +1331,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 588
+                                "x": 90,
+                                "y": 1354
                             }
                         ]
                     },
@@ -1350,8 +1350,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 588
+                                "x": 502,
+                                "y": 1354
                             }
                         ]
                     },
@@ -1369,8 +1369,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 588
+                                "x": 914,
+                                "y": 1354
                             }
                         ]
                     },
@@ -1388,8 +1388,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 588
+                                "x": 1326,
+                                "y": 1354
                             }
                         ]
                     },
@@ -1407,8 +1407,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 616
+                                "x": 90,
+                                "y": 1414
                             }
                         ]
                     },
@@ -1426,8 +1426,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 616
+                                "x": 502,
+                                "y": 1414
                             }
                         ]
                     },
@@ -1445,8 +1445,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 616
+                                "x": 914,
+                                "y": 1414
                             }
                         ]
                     },
@@ -1464,8 +1464,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 616
+                                "x": 1326,
+                                "y": 1414
                             }
                         ]
                     },
@@ -1483,8 +1483,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 644
+                                "x": 90,
+                                "y": 1474
                             }
                         ]
                     },
@@ -1502,8 +1502,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 644
+                                "x": 502,
+                                "y": 1474
                             }
                         ]
                     },
@@ -1521,8 +1521,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 644
+                                "x": 914,
+                                "y": 1474
                             }
                         ]
                     },
@@ -1540,8 +1540,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 644
+                                "x": 1326,
+                                "y": 1474
                             }
                         ]
                     },
@@ -1559,8 +1559,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 672
+                                "x": 90,
+                                "y": 1534
                             }
                         ]
                     },
@@ -1578,8 +1578,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 672
+                                "x": 502,
+                                "y": 1534
                             }
                         ]
                     },
@@ -1597,8 +1597,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 672
+                                "x": 914,
+                                "y": 1534
                             }
                         ]
                     },
@@ -1616,8 +1616,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 672
+                                "x": 1326,
+                                "y": 1534
                             }
                         ]
                     },
@@ -1635,8 +1635,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 20,
-                                "y": 700
+                                "x": 90,
+                                "y": 1594
                             }
                         ]
                     },
@@ -1654,8 +1654,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 220,
-                                "y": 700
+                                "x": 502,
+                                "y": 1594
                             }
                         ]
                     },
@@ -1673,8 +1673,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 420,
-                                "y": 700
+                                "x": 914,
+                                "y": 1594
                             }
                         ]
                     },
@@ -1692,8 +1692,8 @@
                         "map_locations": [
                             {
                                 "map": "Monstersanity",
-                                "x": 620,
-                                "y": 700
+                                "x": 1326,
+                                "y": 1594
                             }
                         ]
                     }
