@@ -9,6 +9,9 @@ You need an Archipelago source checkout and a Python environment that can run it
     python _build/check_export.py <Archipelago checkout> --worlds 48
     python _build/simulate_tracker.py <Archipelago checkout> --worlds 24
 
+To try the pack, `python _build/build_pack.py` zips it into `PopTracker/packs` in your home folder, where both
+PopTracker and Brigantine find it. Reload the pack afterwards.
+
 `export_ap_logic.py` builds one world per option value, and merges their rules into one table that switches on
 the player's options. If the apworld gains options that change logic, add them to `CHOICES`, `SETS` or
 `axis_variants()`. Options the same piece of logic reads together need a combined axis there.
