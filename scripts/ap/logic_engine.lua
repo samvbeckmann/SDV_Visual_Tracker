@@ -172,7 +172,9 @@ end
 local function reach_location(name)
     local l = LOCS[name]
     if not l then return false end
-    if not reach_region(l[1]) then return false end
+    -- not reach_region(): "always reachable" regions only short-circuit region rules in AP,
+    -- the location's own region still has to be reached
+    if not REG[l[1]] then return false end
     return loc_ok(name)
 end
 
@@ -405,6 +407,12 @@ local function has_lived_months(n)
 end
 
 local function can_have_earned_total(amount)
+    -- money_logic.py: the first matching flag wins
+    local flags = opt("custom_logic")
+    if set_has(flags, "Nightmare Money") then amount = amount / 20
+    elseif set_has(flags, "Extreme Money") then amount = amount / 8
+    elseif set_has(flags, "Hard Money") then amount = amount / 2
+    elseif set_has(flags, "Easy Money") then amount = amount * 4 end
     if amount <= 1000 then return true end
     if amount <= 2000 then return helper("earned:2000") end
     if amount <= 3000 then return helper("earned:3000") end
@@ -425,12 +433,48 @@ local function qi_board_enabled()
     return (so & 2) ~= 0 and tonumber(opt("exclude_ginger_island")) ~= 1
 end
 
+local function has_season(s) return helper("season:" .. s) end
+
+-- meme bundle currencies, see money_logic.can_trade
+local MEME_CURRENCIES = {
+    ["Bank Money"] = can_spend,
+    ["Code"] = function() return true end,
+    ["Energy"] = function() return true end,
+    ["Blood"] = function() return true end,
+    ["Clic"] = function(n) return n < 100 or has_lived_months(1) end,
+    ["Time"] = function() return has_lived_months(1) end,
+    ["Steps"] = function(n) return n < 6000 or has_lived_months(n // 10000) end,
+    ["CookieClics"] = function(n) return has_lived_months(n // 10000) end,
+    ["Child"] = function() return helper("children") end,
+    ["Dead Crop"] = function(n)
+        return has_season("Spring") and has_season("Summer") and has_season("Fall") and has_season("Winter")
+            and helper("farming_xp") and can_spend(n * 100)
+    end,
+    ["Dead Pumpkin"] = function(n)
+        return has_season("Fall") and (has_season("Spring") or has_season("Summer") or has_season("Winter"))
+            and has_item("Pumpkin") and can_spend(n * 100)
+    end,
+    ["Missed Fish"] = function(n) return helper("many_fish:" .. math.min(20, math.max(1, n // 4))) end,
+    ["Honeywell"] = function() return has_item("Honey") and helper("well") end,
+    ["Goat"] = function() return helper("goat") end,
+    ["Sleep Days"] = function(n)
+        if tonumber(opt("multiple_day_sleep_enabled")) == 0 or opt("multiple_day_sleep_enabled") == false then return false end
+        return reach_region("Farmhouse") and (n <= 200 or has_season("Winter"))
+    end,
+    ["Time Elapsed"] = function(n)
+        return (n <= 1000 or (n > 1400 and n <= 1800) or has_item("Coffee")) and (n <= 1400 or helper("stable"))
+    end,
+    ["DeathLinks"] = has_lived_months,  -- the bundle only exists with death link on
+}
+
 local CURRENCIES = {
     ["Money"] = true, ["Qi Coin"] = true, ["Golden Walnut"] = true, ["Qi Gem"] = true, ["Star Token"] = true,
 }
+for name in pairs(MEME_CURRENCIES) do CURRENCIES[name] = true end
 
 local function can_trade(currency, amount)
     if amount == 0 then return true end
+    if MEME_CURRENCIES[currency] then return MEME_CURRENCIES[currency](amount) end
     if currency == "Money" then return can_spend(amount) end
     if currency == "Star Token" then return helper("fair") end
     if currency == "Qi Coin" then return helper("casino") and has_lived_months(amount // 1000) end
@@ -455,7 +499,7 @@ local function parse_bundle(bundle)
     return items, tonumber(bundle.number_required) or #items
 end
 
-local function make_bundle_rule(bundle)
+local function make_bundle_rule(bundle, bundle_name)
     local items, number_required = parse_bundle(bundle)
     for _, it in ipairs(items) do
         if CURRENCIES[it.name] then
@@ -499,6 +543,7 @@ local function make_bundle_rule(bundle)
         end
         if not has_lived_months(grind) then return false end
         if needs_well and not helper("well") then return false end
+        if bundle_name == "Pomnut Bundle" and not helper("stable") then return false end
         if number_required <= 0 then return true end
         local have = 0
         for _, item in ipairs(needed) do
@@ -521,7 +566,7 @@ local function build_slot_rules()
         for room, room_bundles in pairs(bundles) do
             local rules = {}
             for bundle_name, bundle in pairs(room_bundles) do
-                local rule = make_bundle_rule(bundle)
+                local rule = make_bundle_rule(bundle, bundle_name)
                 if room == "Raccoon Requests" then
                     local num = tonumber(bundle_name:sub(-1)) or 1
                     OVERRIDE_ENT["Can Complete " .. bundle_name] = function()

@@ -1330,6 +1330,13 @@
         "codes": "719792"
     },
     {
+        "name": "719793",
+        "type": "toggle",
+        "loop": false,
+        "allow_disabled": true,
+        "codes": "719793"
+    },
+    {
         "name": "719796",
         "type": "toggle",
         "loop": false,

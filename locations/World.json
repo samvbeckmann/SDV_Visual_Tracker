@@ -166,7 +166,6 @@
             },
             {
                 "name": "Grim Reaper Statue",
-                "visibility_rules":["tshuffle"],
                 "access_rules":
                     [],
                 "sections":[
